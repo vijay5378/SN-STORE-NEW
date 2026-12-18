@@ -78,6 +78,56 @@
   will-change: transform;
 }
 
+/* Premium boutique micro-interactions */
+@keyframes sn-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sn-fade-up {
+  animation: sn-fade-up 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.sn-card-lift {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sn-card-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px -12px rgba(74, 44, 42, 0.14);
+}
+
+.sn-btn-luxe {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.sn-btn-luxe:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px -8px rgba(183, 110, 121, 0.35);
+}
+
+.sn-btn-luxe:active {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sn-falling-petal,
+  .sn-fade-up {
+    animation: none !important;
+  }
+  .sn-card-lift,
+  .sn-btn-luxe {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
 @media print {
   .no-print {
     display: none !important;
