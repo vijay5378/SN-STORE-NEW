@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import { Cormorant_Garamond, DM_Sans, Playfair_Display } from 'next/font/google';
 import './globals.css';
 import { StoreProvider } from '@/components/store/StoreContext';
-import { FallingFlowers } from '@/components/store/FallingFlowers';
 import { BackToTop } from '@/components/store/BackToTop';
 
 const playfair = Playfair_Display({
@@ -67,7 +66,6 @@ export default function RootLayout({
     >
       <body className="bg-surface text-on-surface font-body antialiased selection:bg-blush-pink selection:text-deep-brown">
         <StoreProvider>
-          <FallingFlowers />
           {children}
           <BackToTop />
         </StoreProvider>
