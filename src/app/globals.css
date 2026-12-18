@@ -59,7 +59,6 @@
   }
 }
 
-@media print {
 @keyframes sn-fade-up {
   from {
     opacity: 0;
