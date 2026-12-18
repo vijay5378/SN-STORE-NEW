@@ -3,6 +3,7 @@ import { Cormorant_Garamond, DM_Sans, Playfair_Display } from 'next/font/google'
 import './globals.css';
 import { StoreProvider } from '@/components/store/StoreContext';
 import { FallingFlowers } from '@/components/store/FallingFlowers';
+import { BackToTop } from '@/components/store/BackToTop';
 
 const playfair = Playfair_Display({
   subsets: ['latin'],
@@ -68,6 +69,7 @@ export default function RootLayout({
         <StoreProvider>
           <FallingFlowers />
           {children}
+          <BackToTop />
         </StoreProvider>
       </body>
     </html>
