@@ -187,8 +187,8 @@ export const HOMEPAGE_CATEGORY_TILES: HomepageCategoryTile[] = [
   {
     label: 'ANIME STATUES',
     href: '/shop?category=anime-statues',
-    image: '/images/anime-statue-tanjiro.jpg',
-    alt: 'Tanjiro Kamado chibi anime statue on display base',
+    image: '/images/anime-statue-ssb-goku.jpg',
+    alt: 'Super Saiyan Blue Goku Mini Statue on translucent red display base',
   },
   {
     label: 'ANIME KEYCHAINS',
