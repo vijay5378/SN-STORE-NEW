@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { DEFAULT_INSTAGRAM_URL, DEFAULT_WHATSAPP_NUMBER } from '@/lib/social';
 import { ArrowRight, ShieldCheck, Star } from 'lucide-react';
 import { InstagramIcon } from '@/components/icons/SocialIcons';
 import { NewsletterForm } from '@/components/store/NewsletterForm';
@@ -50,8 +51,47 @@ export default function HomePage() {
   const personalisedGifts = listProducts({ personalisable: true, sort: 'featured' }).slice(0, 4);
   const verifiedReviews = listRecentVerifiedReviews(3);
 
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://favored-mintcream-tarsier-61.hostingersite.com';
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': ['Organization', 'LocalBusiness', 'Store'],
+        '@id': `${siteUrl}/#organization`,
+        name: 'SN STORE',
+        url: siteUrl,
+        telephone: `+91${DEFAULT_WHATSAPP_NUMBER}`,
+        email: 'snstore42@gmail.com',
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: 'WZ-1607, Nangal Raya',
+          addressLocality: 'New Delhi',
+          postalCode: '110046',
+          addressCountry: 'IN',
+        },
+        sameAs: [DEFAULT_INSTAGRAM_URL],
+      },
+      {
+        '@type': 'WebSite',
+        '@id': `${siteUrl}/#website`,
+        url: siteUrl,
+        name: 'SN STORE',
+        publisher: { '@id': `${siteUrl}/#organization` },
+        potentialAction: {
+          '@type': 'SearchAction',
+          target: `${siteUrl}/shop?q={search_term_string}`,
+          'query-input': 'required name=search_term_string',
+        },
+      },
+    ],
+  };
+
   return (
     <StoreShell>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       {/* 1. Editorial Hero Section */}
       <section className="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-section-sm lg:py-section-md">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">

@@ -3,6 +3,7 @@ import { Cormorant_Garamond, DM_Sans, Playfair_Display } from 'next/font/google'
 import './globals.css';
 import { StoreProvider } from '@/components/store/StoreContext';
 import { BackToTop } from '@/components/store/BackToTop';
+import { WebMcpTools } from '@/components/store/WebMcpTools';
 
 const playfair = Playfair_Display({
   subsets: ['latin'],
@@ -28,6 +29,10 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://favored-mintcream-tarsier-61.hostingersite.com'),
+  alternates: {
+    canonical: '/',
+  },
   title: {
     default: 'SN STORE — Discover Things You\'ll Love.',
     template: '%s | SN STORE',
@@ -66,6 +71,7 @@ export default function RootLayout({
     >
       <body className="bg-surface text-on-surface font-body antialiased selection:bg-blush-pink selection:text-deep-brown">
         <StoreProvider>
+          <WebMcpTools />
           {children}
           <BackToTop />
         </StoreProvider>

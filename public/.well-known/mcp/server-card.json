@@ -1,0 +1,11 @@
+{
+  "name": "sn-store-mcp",
+  "version": "1.0.0",
+  "description": "SN STORE e-commerce storefront — jewellery, anime figures, keychains, bottles, handmade bags, stationery, and gift hampers.",
+  "endpoint": "https://favored-mintcream-tarsier-61.hostingersite.com/api/products",
+  "capabilities": {
+    "tools": true,
+    "resources": true,
+    "prompts": false
+  }
+}
