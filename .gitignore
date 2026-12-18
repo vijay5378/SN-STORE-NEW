@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+data/
+.env
+.env.local
+.env*.local
+public/uploads/
+npm-debug.log*
+tsconfig.tsbuildinfo
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.zip
+.DS_Store
