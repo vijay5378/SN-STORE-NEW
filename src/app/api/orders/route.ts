@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { sendTelegramOrderNotification } from '@/lib/telegram';
 import { ORDER_ACCESS_COOKIE_NAME, signOrderReceiptToken } from '@/lib/auth';
 import { isValidIndianPhone, isValidIndianPin } from '@/lib/format';
 import { createOrder, type CreateOrderInput } from '@/lib/repo/orders';
@@ -75,6 +76,15 @@ export async function POST(req: NextRequest) {
       razorpayOrderId: body.razorpayOrderId,
       razorpayPaymentId: body.razorpayPaymentId,
       items: body.items,
+    });
+
+    void sendTelegramOrderNotification({
+      type: 'order_created',
+      orderNumber: order.order_number,
+      customerName: order.customer_name,
+      totalAmount: order.total,
+      paymentMethod: order.payment_method,
+      orderStatus: order.status,
     });
 
     const res = NextResponse.json({ order }, { status: 201 });

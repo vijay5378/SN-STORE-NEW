@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { ORDER_ACCESS_COOKIE_NAME, signOrderReceiptToken } from '@/lib/auth';
 import { getDb } from '@/lib/db';
 import { verifyRazorpaySignature } from '@/lib/razorpay';
+import { sendTelegramOrderNotification } from '@/lib/telegram';
 import { createOrder, type CreateOrderInput } from '@/lib/repo/orders';
 import {
   checkRateLimit,
@@ -72,6 +73,13 @@ export async function POST(req: NextRequest) {
         target: body.razorpay_order_id,
         status: 'blocked',
       });
+      void sendTelegramOrderNotification({
+        type: 'payment_failed',
+        orderNumber: body.razorpay_order_id,
+        paymentMethod: 'razorpay',
+        orderStatus: 'Failed',
+        reason: 'Invalid Razorpay signature',
+      });
       return NextResponse.json({ error: 'Invalid payment signature.' }, { status: 400 });
     }
 
@@ -90,6 +98,15 @@ export async function POST(req: NextRequest) {
       target: order.order_number,
       details: { total: order.total, razorpayPaymentId: body.razorpay_payment_id },
       status: 'success',
+    });
+
+    void sendTelegramOrderNotification({
+      type: 'payment_verified',
+      orderNumber: order.order_number,
+      customerName: order.customer_name,
+      totalAmount: order.total,
+      paymentMethod: 'razorpay',
+      orderStatus: order.status,
     });
 
     const res = NextResponse.json({ order }, { status: 201 });
