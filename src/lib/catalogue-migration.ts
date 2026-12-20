@@ -3212,7 +3212,20 @@ export function ensureCatalogueHierarchyAndSampleProducts(db: DatabaseSync): voi
       'Kawaii Chibi Acrylic Anime Keychain',
       'Soft Lavender Aesthetic Sipper Bottle',
       'Pastel Blush Insulated Bottle (500ml)',
-      'Embroidered Character Mini Pouch'
+      'Embroidered Character Mini Pouch',
+      'Rose Gold Bracelet',
+      'Pearl Beaded Bracelet',
+      'Velvet Blush Plush Bunny Companion',
+      'Single Stem Crochet Rose Keepsake',
+      'Mini Crochet Cloud & Tulip Bag Charm',
+      'Handmade Crochet Strawberry Bunny Keychain',
+      'Warm Tulip Night Table Lamp',
+      'Crescent Moon Ambient Desk Lamp',
+      'Moonlit Shrine Collector Anime Statue',
+      'Moonlit Shrine Collector Figurine',
+      'Sakura Spirit Chibi Anime Statue',
+      'Sakura Spirit Chibi Collectible Figure',
+      'Engraved Keepsake Locket'
     );
   `);
 
