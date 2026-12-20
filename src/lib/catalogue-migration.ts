@@ -3193,6 +3193,28 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
 export function ensureCatalogueHierarchyAndSampleProducts(db: DatabaseSync): void {
   const now = new Date().toISOString();
 
+  db.exec(`
+    DELETE FROM products WHERE name IN (
+      'Anime & Aesthetic Curation Hamper',
+      'Charm Bracelet',
+      'Korean Flower Earrings',
+      'Pearl Drop Necklace',
+      'Pearl Accent Blush Claw Clip',
+      'Daisy Crochet Hair Clips (Pair of 2)',
+      'Ruffled Lavender Crochet Scrunchie',
+      'Pearl Handle Mini Crochet Sling Bag',
+      'Linen Hardcover Gratitude & Memory Journal',
+      'Cozy Cream Bear Desk Plushie',
+      'Little Joys Undated Aesthetic Planner',
+      'Celestial Katana Enamel Keychain',
+      'Minimal Gold Pendant Necklace',
+      'Everlasting Pastel Crochet Tulip Bouquet',
+      'Kawaii Chibi Acrylic Anime Keychain',
+      'Soft Lavender Aesthetic Sipper Bottle',
+      'Pastel Blush Insulated Bottle (500ml)'
+    );
+  `);
+
   const upsertCat = db.prepare(`
     INSERT INTO categories (name, slug, parent_slug, description, image, starting_price, sort_order, is_visible, created_at)
     VALUES (?, ?, ?, ?, ?, ?, ?, 1, ?)
