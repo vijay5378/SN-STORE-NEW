@@ -30,7 +30,7 @@ export interface EmailNotificationRecord {
   payload: OrderEmailPayload;
 }
 
-const OWNER_EMAIL = 'snstore42@gmail.com';
+const OWNER_EMAIL = 'snstore590@gmail.com';
 const sentKeys = new Set<string>();
 const notificationHistory: EmailNotificationRecord[] = [];
 
