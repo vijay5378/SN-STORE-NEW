@@ -3193,6 +3193,31 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
 export function ensureCatalogueHierarchyAndSampleProducts(db: DatabaseSync): void {
   const now = new Date().toISOString();
 
+  // Remove confirmed demo/placeholder SKUs from existing SQLite databases
+  db.exec(`
+    DELETE FROM products WHERE sku IN (
+      'SN-ACC-01','SN-ACC-02','SN-ACC-03',
+      'SN-ANF-01','SN-ANF-02','SN-ANF-03',
+      'SN-ANK-01','SN-ANK-02',
+      'SN-ANM-01','SN-ANM-02','SN-ANM-03',
+      'SN-ANS-01','SN-ANS-02',
+      'SN-BAG-01','SN-BAG-02',
+      'SN-BK-01','SN-BK-02',
+      'SN-BRC-01','SN-BRC-02','SN-BRC-03',
+      'SN-BTL-01','SN-BTL-02',
+      'SN-CRF-01','SN-CRF-02',
+      'SN-CRH-01','SN-CRH-02',
+      'SN-CRK-01','SN-CRK-02',
+      'SN-DEC-01','SN-DEC-02','SN-DEC-03',
+      'SN-EAR-01','SN-EAR-02','SN-EAR-03',
+      'SN-HMP-01','SN-HMP-02','SN-HMP-03','SN-HMP-04',
+      'SN-LMP-01','SN-LMP-02',
+      'SN-NCK-01','SN-NCK-02','SN-NCK-03','SN-NCK-102',
+      'SN-PRS-01','SN-PRS-02',
+      'SN-TOY-01','SN-TOY-02'
+    );
+  `);
+
   const upsertCat = db.prepare(`
     INSERT INTO categories (name, slug, parent_slug, description, image, starting_price, sort_order, is_visible, created_at)
     VALUES (?, ?, ?, ?, ?, ?, ?, 1, ?)
