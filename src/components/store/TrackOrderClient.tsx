@@ -178,8 +178,8 @@ export function TrackOrderClient({
           {order.status === 'cancelled' || order.status === 'returned' ? (
             <div className="p-gutter-md rounded-sm bg-error-container text-error font-body text-body-md">
               {order.status === 'returned'
-                ? 'This order was marked returned. Contact snstore42@gmail.com if you need assistance.'
-                : 'This order was cancelled. Contact snstore42@gmail.com if you need assistance.'}
+                ? 'This order was marked returned. Contact snstore590@gmail.com if you need assistance.'
+                : 'This order was cancelled. Contact snstore590@gmail.com if you need assistance.'}
             </div>
           ) : (
             <div className="grid grid-cols-2 sm:grid-cols-6 gap-gutter-md">

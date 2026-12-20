@@ -33,7 +33,7 @@ const FAQS = [
   },
   {
     q: 'Do you accept returns or offer refunds?',
-    a: 'SN STORE follows a No Return and No Refund policy for change of mind, so please review product descriptions and details carefully before placing an order. However, if a product arrives damaged, defective, or incorrect, please contact snstore42@gmail.com or WhatsApp support within 48 hours with unboxing photos—applicable statutory rights under Indian consumer protection law always apply.',
+    a: 'SN STORE follows a No Return and No Refund policy for change of mind, so please review product descriptions and details carefully before placing an order. However, if a product arrives damaged, defective, or incorrect, please contact snstore590@gmail.com or WhatsApp support within 48 hours with unboxing photos—applicable statutory rights under Indian consumer protection law always apply.',
   },
 ];
 

@@ -93,7 +93,7 @@ export default function AboutPage() {
           </div>
           <p className="font-body text-body-sm text-on-surface-variant pt-2">
             Seller: SN STORE ([Proprietor / Entity Placeholder]) · Studio 14, Kala Ghoda Lane,
-            Fort, Mumbai 400001 · Grievance Support: snstore42@gmail.com
+            Fort, Mumbai 400001 · Grievance Support: snstore590@gmail.com
           </p>
         </section>
       </div>

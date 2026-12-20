@@ -3211,7 +3211,8 @@ export function ensureCatalogueHierarchyAndSampleProducts(db: DatabaseSync): voi
       'Everlasting Pastel Crochet Tulip Bouquet',
       'Kawaii Chibi Acrylic Anime Keychain',
       'Soft Lavender Aesthetic Sipper Bottle',
-      'Pastel Blush Insulated Bottle (500ml)'
+      'Pastel Blush Insulated Bottle (500ml)',
+      'Embroidered Character Mini Pouch'
     );
   `);
 

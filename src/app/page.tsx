@@ -61,7 +61,7 @@ export default function HomePage() {
         name: 'SN STORE',
         url: siteUrl,
         telephone: `+91${DEFAULT_WHATSAPP_NUMBER}`,
-        email: 'snstore42@gmail.com',
+        email: 'snstore590@gmail.com',
         address: {
           '@type': 'PostalAddress',
           streetAddress: 'WZ-1607, Nangal Raya',
@@ -458,81 +458,6 @@ export default function HomePage() {
           )}
         </section>
       </ScrollReveal>
-
-      {/* 10. Follow Us on Instagram & Curated Gallery */}
-      <ScrollReveal>
-        <section className="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg pb-section-md">
-          <div className="text-center max-w-2xl mx-auto mb-gutter-xl flex flex-col items-center">
-            <a
-              href={settings.instagramUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blush-pink text-on-primary-container hover:bg-primary hover:text-pure-white transition-colors duration-state-change font-label text-label-md tracking-wide mb-gutter-sm"
-            >
-              <InstagramIcon className="w-4 h-4" />
-              <span>{settings.instagramUsername}</span>
-            </a>
-            <h2 className="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface mb-gutter-sm">
-              Follow Us on Instagram
-            </h2>
-            <p className="font-body text-body-md text-on-surface-variant">
-              Curated moments from our studio — anime collectibles, adjustable rings, stylish
-              jewellery, and custom gift hampers.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-gutter-md">
-            {siteContent.gallery.images.map((item, idx) => (
-              <a
-                key={idx}
-                href={settings.instagramUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`${item.caption} — view on Instagram ${settings.instagramUsername}`}
-                className="group relative aspect-square overflow-hidden rounded-sm border border-outline-variant bg-soft-beige block"
-              >
-                <img
-                  src={item.src}
-                  alt={item.alt}
-                  loading="lazy"
-                  className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-image-zoom ease-image-zoom"
-                />
-                <span className="absolute top-2.5 right-2.5 w-7 h-7 rounded-full bg-surface/90 text-on-surface flex items-center justify-center shadow-sm">
-                  <InstagramIcon className="w-3.5 h-3.5" />
-                </span>
-                <div className="absolute inset-x-0 bottom-0 bg-deep-brown/75 text-warm-ivory px-3 py-2 opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">
-                  <p className="font-label text-label-md">{item.caption}</p>
-                </div>
-              </a>
-            ))}
-          </div>
-
-          <div className="mt-gutter-xl flex justify-center">
-            <a
-              href={settings.instagramUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-gutter-lg py-3 rounded-sm border border-deep-brown bg-surface-container-lowest text-on-surface hover:bg-blush-pink transition-colors duration-state-change font-label text-label-lg"
-            >
-              <InstagramIcon className="w-4 h-4" />
-              <span>Follow {settings.instagramUsername} on Instagram</span>
-            </a>
-          </div>
-        </section>
-      </ScrollReveal>
-
-      {/* 11. Newsletter Subscription */}
-      <section className="bg-soft-beige border-t border-outline-variant py-section-sm">
-        <div className="max-w-3xl mx-auto px-gutter-md lg:px-gutter-lg text-center flex flex-col gap-gutter-md">
-          <h2 className="font-headline text-headline-md text-on-surface">
-            Join the SN STORE Journal
-          </h2>
-          <p className="font-body text-body-md text-on-surface-variant">
-            Early access to limited gift hampers, festive launches, and quiet notes from our studio.
-          </p>
-          <NewsletterForm />
-        </div>
-      </section>
     </StoreShell>
   );
 }

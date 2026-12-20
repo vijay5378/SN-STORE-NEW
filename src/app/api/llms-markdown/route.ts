@@ -6,7 +6,7 @@ export async function GET() {
 Indian boutique for jewellery, anime figures & keychains, bottles, lamps, crochet, handmade bags, stationery, and personalised gift hampers.
 
 ## Contact
-- Email: [snstore42@gmail.com](mailto:snstore42@gmail.com)
+- Email: [snstore590@gmail.com](mailto:snstore590@gmail.com)
 - Phone / WhatsApp: [+91 8882753576](tel:+918882753576)
 - Address: WZ-1607, Nangal Raya, New Delhi - 110046
 - Instagram: https://www.instagram.com/sn_store59/

@@ -109,7 +109,7 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
 export const DEFAULT_STORE_SETTINGS: StoreSettings = {
   storeName: 'SN STORE',
   tagline: 'Discover Things You\'ll Love.',
-  supportEmail: 'snstore42@gmail.com',
+  supportEmail: 'snstore590@gmail.com',
   supportPhone: '+91 98204 11220',
   supportHours: 'Mon–Sat, 10 AM – 7 PM IST',
   studioAddress: 'WZ-1607, Nangal Raya, New Delhi - 110046',

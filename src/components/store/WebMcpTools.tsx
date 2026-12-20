@@ -46,7 +46,7 @@ export function WebMcpTools() {
         inputSchema: { type: 'object', properties: {} },
         execute: async () => ({
           storeName: 'SN STORE',
-          email: 'snstore42@gmail.com',
+          email: 'snstore590@gmail.com',
           phone: `+91 ${DEFAULT_WHATSAPP_NUMBER}`,
           whatsappUrl: `https://wa.me/91${DEFAULT_WHATSAPP_NUMBER}`,
           address: 'WZ-1607, Nangal Raya, New Delhi - 110046',
