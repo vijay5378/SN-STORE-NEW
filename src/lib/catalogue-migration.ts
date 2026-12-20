@@ -3225,7 +3225,12 @@ export function ensureCatalogueHierarchyAndSampleProducts(db: DatabaseSync): voi
       'Moonlit Shrine Collector Figurine',
       'Sakura Spirit Chibi Anime Statue',
       'Sakura Spirit Chibi Collectible Figure',
-      'Engraved Keepsake Locket'
+      'Engraved Keepsake Locket',
+      'Golden Hoop Earrings',
+      'Pearl Stud Earrings',
+      'Sakura Enamel Pin & Charm Set',
+      'Mini Desk Buddy Figurine',
+      'Pastel Acrylic Character Standee'
     );
   `);
 
