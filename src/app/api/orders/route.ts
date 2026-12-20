@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { sendTelegramOrderNotification } from '@/lib/telegram';
+import { sendOwnerOrderEmail } from '@/lib/email-notifications';
 import { ORDER_ACCESS_COOKIE_NAME, signOrderReceiptToken } from '@/lib/auth';
 import { isValidIndianPhone, isValidIndianPin } from '@/lib/format';
 import { createOrder, type CreateOrderInput } from '@/lib/repo/orders';
@@ -85,6 +86,24 @@ export async function POST(req: NextRequest) {
       totalAmount: order.total,
       paymentMethod: order.payment_method,
       orderStatus: order.status,
+    });
+
+    void sendOwnerOrderEmail({
+      orderNumber: order.order_number,
+      customerName: order.customer_name,
+      customerPhone: order.customer_phone,
+      customerEmail: order.customer_email,
+      items: (order.items ?? []).map((i) => ({
+        name: i.name,
+        quantity: i.quantity,
+        unitPrice: i.unit_price,
+      })),
+      totalAmount: order.total,
+      paymentMethod: order.payment_method,
+      paymentStatus: order.payment_status,
+      deliveryAddress: `${order.address_line1}, ${order.city}, ${order.state} - ${order.pincode}`,
+      createdAt: order.created_at,
+      eventType: 'order_created',
     });
 
     const res = NextResponse.json({ order }, { status: 201 });

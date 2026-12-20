@@ -3,6 +3,7 @@ import { ORDER_ACCESS_COOKIE_NAME, signOrderReceiptToken } from '@/lib/auth';
 import { getDb } from '@/lib/db';
 import { verifyRazorpaySignature } from '@/lib/razorpay';
 import { sendTelegramOrderNotification } from '@/lib/telegram';
+import { sendOwnerOrderEmail } from '@/lib/email-notifications';
 import { createOrder, type CreateOrderInput } from '@/lib/repo/orders';
 import {
   checkRateLimit,
@@ -107,6 +108,24 @@ export async function POST(req: NextRequest) {
       totalAmount: order.total,
       paymentMethod: 'razorpay',
       orderStatus: order.status,
+    });
+
+    void sendOwnerOrderEmail({
+      orderNumber: order.order_number,
+      customerName: order.customer_name,
+      customerPhone: order.customer_phone,
+      customerEmail: order.customer_email,
+      items: (order.items ?? []).map((i) => ({
+        name: i.name,
+        quantity: i.quantity,
+        unitPrice: i.unit_price,
+      })),
+      totalAmount: order.total,
+      paymentMethod: 'razorpay',
+      paymentStatus: order.payment_status,
+      deliveryAddress: `${order.address_line1}, ${order.city}, ${order.state} - ${order.pincode}`,
+      createdAt: order.created_at,
+      eventType: 'payment_verified',
     });
 
     const res = NextResponse.json({ order }, { status: 201 });
