@@ -3236,6 +3236,15 @@ export function ensureCatalogueHierarchyAndSampleProducts(db: DatabaseSync): voi
       'Layered Heart Gold Necklace',
       'Woven Lavender Crochet Tote Bag'
     );
+    DELETE FROM order_items WHERE order_id IN (
+      SELECT id FROM orders WHERE order_number IN ('SN-2044','SN-2045','SN-2046','SN-2047','SN-2048','SN-2049') OR customer_email LIKE '%@example.in'
+    );
+    DELETE FROM order_status_history WHERE order_id IN (
+      SELECT id FROM orders WHERE order_number IN ('SN-2044','SN-2045','SN-2046','SN-2047','SN-2048','SN-2049') OR customer_email LIKE '%@example.in'
+    );
+    DELETE FROM orders WHERE order_number IN ('SN-2044','SN-2045','SN-2046','SN-2047','SN-2048','SN-2049') OR customer_email LIKE '%@example.in';
+    DELETE FROM customers WHERE email LIKE '%@example.in';
+    UPDATE products SET sales_count = 0 WHERE id NOT IN (SELECT DISTINCT product_id FROM order_items WHERE product_id IS NOT NULL);
   `);
 
   const upsertCat = db.prepare(`
