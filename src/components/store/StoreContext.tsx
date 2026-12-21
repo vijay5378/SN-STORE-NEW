@@ -5,6 +5,77 @@ import type { CartItem, Product } from '@/lib/types';
 
 const CART_STORAGE_KEY = 'sn_store_cart_v1';
 const WISHLIST_STORAGE_KEY = 'sn_store_wishlist_v1';
+const DEMO_CLEANUP_KEY = 'sn_store_demo_cleanup_v1';
+const PRESERVED_PRODUCT_KEYS = new Set([
+  CART_STORAGE_KEY,
+  WISHLIST_STORAGE_KEY,
+  'sn_store_recently_viewed_v1',
+]);
+
+function isDemoOrderOrCustomerValue(raw: string): boolean {
+  return (
+    /@example\.in/i.test(raw) ||
+    /#?SN-204\d*\b/i.test(raw) ||
+    /\b(Ananya Sharma|Meera Nair|Rhea Kapoor|Kavya Iyer|Diya Deshmukh)\b/i.test(raw)
+  );
+}
+
+export function runOneTimeDemoStorageCleanup(): void {
+  if (typeof window === 'undefined') return;
+  try {
+    if (window.localStorage.getItem(DEMO_CLEANUP_KEY) === '1') return;
+
+    const keys: string[] = [];
+    for (let i = 0; i < window.localStorage.length; i++) {
+      const k = window.localStorage.key(i);
+      if (k) keys.push(k);
+    }
+
+    for (const key of keys) {
+      if (key === DEMO_CLEANUP_KEY || PRESERVED_PRODUCT_KEYS.has(key)) continue;
+      if (/product|catalog/i.test(key) && !/order|customer/i.test(key)) continue;
+      const val = window.localStorage.getItem(key);
+      if (!val || !isDemoOrderOrCustomerValue(val)) continue;
+
+      try {
+        const parsed = JSON.parse(val) as unknown;
+        if (Array.isArray(parsed)) {
+          const filtered = parsed.filter((item) => !isDemoOrderOrCustomerValue(JSON.stringify(item)));
+          if (filtered.length === 0) {
+            window.localStorage.removeItem(key);
+          } else if (filtered.length !== parsed.length) {
+            window.localStorage.setItem(key, JSON.stringify(filtered));
+          }
+          continue;
+        }
+        if (parsed && typeof parsed === 'object') {
+          const obj = parsed as Record<string, unknown>;
+          let handledNestedArrays = false;
+          for (const prop of Object.keys(obj)) {
+            if (Array.isArray(obj[prop])) {
+              handledNestedArrays = true;
+              obj[prop] = (obj[prop] as unknown[]).filter(
+                (item) => !isDemoOrderOrCustomerValue(JSON.stringify(item))
+              );
+            }
+          }
+          if (handledNestedArrays) {
+            window.localStorage.setItem(key, JSON.stringify(obj));
+            continue;
+          }
+        }
+      } catch {
+        // non-JSON string with demo marker
+      }
+
+      window.localStorage.removeItem(key);
+    }
+
+    window.localStorage.setItem(DEMO_CLEANUP_KEY, '1');
+  } catch {
+    // ignore localStorage errors
+  }
+}
 
 interface StoreContextValue {
   cart: CartItem[];
@@ -43,6 +114,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   const [standardShippingFee, setStandardShippingFee] = useState(69);
 
   useEffect(() => {
+    runOneTimeDemoStorageCleanup();
     try {
       const savedCart = window.localStorage.getItem(CART_STORAGE_KEY);
       if (savedCart) {

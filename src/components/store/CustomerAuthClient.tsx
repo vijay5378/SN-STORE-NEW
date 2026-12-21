@@ -93,7 +93,7 @@ export function CustomerAuthClient({ mode }: { mode: 'login' | 'register' }) {
             required
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            placeholder="you@example.in"
+            placeholder="you@domain.com"
             className="rounded-sm border border-outline-variant bg-surface px-3 py-2.5 text-body-md focus:border-primary focus:outline-none"
           />
         </label>

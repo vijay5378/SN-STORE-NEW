@@ -80,10 +80,25 @@ export function getDashboardAnalytics(range: AnalyticsRange = '30d'): DashboardA
 
   const agg = db
     .prepare(
-      `SELECT COALESCE(SUM(total), 0) AS rev, COUNT(*) AS cnt, COALESCE(AVG(total), 0) AS aov
+      `SELECT COUNT(*) AS cnt
        FROM orders ${where}`
     )
-    .get(...params) as { rev: number; cnt: number; aov: number };
+    .get(...params) as { cnt: number };
+
+  const paidClauses: string[] = [
+    "payment_status = 'paid'",
+    "status NOT IN ('cancelled', 'returned')",
+  ];
+  if (startIso) paidClauses.push('created_at >= ?');
+  if (endIso) paidClauses.push('created_at < ?');
+  const paidWhere = `WHERE ${paidClauses.join(' AND ')}`;
+
+  const paidAgg = db
+    .prepare(
+      `SELECT COALESCE(SUM(total), 0) AS rev, COALESCE(AVG(total), 0) AS aov
+       FROM orders ${paidWhere}`
+    )
+    .get(...params) as { rev: number; aov: number };
 
   const pendingRow = db
     .prepare("SELECT COUNT(*) AS cnt FROM orders WHERE status IN ('pending', 'confirmed', 'processing')")
@@ -155,14 +170,14 @@ export function getDashboardAnalytics(range: AnalyticsRange = '30d'): DashboardA
   return {
     range,
     kpis: {
-      totalRevenue: Math.round(Number(agg.rev || 0)),
+      totalRevenue: Math.round(Number(paidAgg.rev || 0)),
       totalOrders: Number(agg.cnt || 0),
       totalCustomers: Number(custRow.cnt || 0),
       totalProducts: Number(prodRow.cnt || 0),
       pendingOrders: Number(pendingRow.cnt || 0),
       completedOrders: Number(completedRow.cnt || 0),
       lowStockProductsCount: lowStockRows.length,
-      avgOrderValue: Math.round(Number(agg.aov || 0)),
+      avgOrderValue: Math.round(Number(paidAgg.aov || 0)),
     },
     revenueSeries,
     categorySales: catSalesRows.map((r) => ({

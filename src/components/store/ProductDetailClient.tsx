@@ -516,7 +516,7 @@ export function ProductDetailClient({
               required
               value={revOrder}
               onChange={(e) => setRevOrder(e.target.value)}
-              placeholder="Delivered Order # * (e.g. SN-2048)"
+              placeholder="Delivered Order # * (e.g. SN-1001)"
               className="rounded-sm border border-outline-variant bg-surface px-3 py-2 text-body-sm uppercase focus:border-primary focus:outline-none"
             />
             <select

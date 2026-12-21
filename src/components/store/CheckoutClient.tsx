@@ -366,7 +366,7 @@ export function CheckoutClient({
                       required
                       value={customerName}
                       onChange={(e) => setCustomerName(e.target.value)}
-                      placeholder="e.g. Ananya Sharma"
+                      placeholder="Enter your full name"
                       className="rounded-sm border border-outline-variant bg-surface px-3 py-2 text-body-md focus:border-primary focus:outline-none"
                     />
                   </label>
@@ -391,7 +391,7 @@ export function CheckoutClient({
                       type="email"
                       value={customerEmail}
                       onChange={(e) => setCustomerEmail(e.target.value)}
-                      placeholder="ananya@example.in"
+                      placeholder="you@domain.com"
                       className="rounded-sm border border-outline-variant bg-surface px-3 py-2 text-body-md focus:border-primary focus:outline-none"
                     />
                   </label>

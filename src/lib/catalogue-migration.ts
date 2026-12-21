@@ -44,7 +44,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 92,
+    salesCount: 0,
   },
   {
     name: 'Layered Heart Gold Necklace',
@@ -66,7 +66,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 41,
+    salesCount: 0,
   },
   // 9 New ₹100 Necklaces
   {
@@ -90,7 +90,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 54,
+    salesCount: 0,
   },
   {
     name: 'Vintage Butterfly Pearl Frame Pendant Necklace',
@@ -113,7 +113,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 38,
+    salesCount: 0,
   },
   {
     name: 'Black Enamel Love Letter Envelope Pendant Necklace',
@@ -136,7 +136,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 40,
+    salesCount: 0,
   },
   {
     name: 'Celestial Cherub & Star Coin Pendant Necklace',
@@ -159,7 +159,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 45,
+    salesCount: 0,
   },
   {
     name: 'Gold Barbed-Wire Heart Pendant Necklace',
@@ -182,7 +182,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 36,
+    salesCount: 0,
   },
   {
     name: 'Crystal Sunburst Medallion Pendant Necklace',
@@ -205,7 +205,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 47,
+    salesCount: 0,
   },
   {
     name: 'Puffed Gold Heart Beaded Snake Chain Necklace',
@@ -228,7 +228,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 39,
+    salesCount: 0,
   },
   {
     name: 'Celestial Moon & Star Open Frame Necklace',
@@ -251,7 +251,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 35,
+    salesCount: 0,
   },
   {
     name: 'Minimalist Floating Open Heart Snake Chain Necklace',
@@ -274,7 +274,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 49,
+    salesCount: 0,
   },
   // 13 New ₹129 Silver & Enamel Necklaces
   {
@@ -296,7 +296,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 18,
+    salesCount: 0,
   },
   {
     name: 'Black Enamel Om Pendant Necklace',
@@ -317,7 +317,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 16,
+    salesCount: 0,
   },
   {
     name: 'Round Cutout Cross Pendant Necklace',
@@ -338,7 +338,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 14,
+    salesCount: 0,
   },
   {
     name: 'Black Enamel Sunglasses Pendant Necklace',
@@ -359,7 +359,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 15,
+    salesCount: 0,
   },
   {
     name: 'Dark Enamel Bat Emblem Necklace',
@@ -380,7 +380,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 19,
+    salesCount: 0,
   },
   {
     name: 'Black Enamel Dollar Sign Necklace',
@@ -401,7 +401,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 17,
+    salesCount: 0,
   },
   {
     name: 'Greek Key Engraved Cross Necklace',
@@ -422,7 +422,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 20,
+    salesCount: 0,
   },
   {
     name: 'Medical Alert Dog Tag Necklace',
@@ -443,7 +443,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 12,
+    salesCount: 0,
   },
   {
     name: 'Red Stone Studded Cross Necklace',
@@ -464,7 +464,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 21,
+    salesCount: 0,
   },
   {
     name: 'Glowing Golden Lantern & Pearl Drop Earrings',
@@ -485,7 +485,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 16,
+    salesCount: 0,
   },
   {
     name: 'Horned Emblem Medallion Ball Chain',
@@ -506,7 +506,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 16,
+    salesCount: 0,
   },
   {
     name: 'Black Enamel Geometric Bar Necklace',
@@ -527,7 +527,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 15,
+    salesCount: 0,
   },
   {
     name: 'Deep Red Stone Bar Pendant Necklace',
@@ -548,7 +548,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 17,
+    salesCount: 0,
   },
   {
     name: 'Black Enamel Flared Cross Necklace',
@@ -569,7 +569,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 19,
+    salesCount: 0,
   },
   {
     name: 'Brushed Black Engraved Dog Tag Necklace',
@@ -590,7 +590,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 14,
+    salesCount: 0,
   },
   {
     name: 'Oxidized Silver Red-Eye Rabbit Pendant Necklace',
@@ -611,7 +611,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 17,
+    salesCount: 0,
   },
   {
     name: 'Winged Dragon Sword & Red Crystal Pendant Necklace',
@@ -632,7 +632,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 16,
+    salesCount: 0,
   },
   {
     name: 'Her King & His Queen Couple Link Bracelet Set (Black & Silver)',
@@ -653,7 +653,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 20,
+    salesCount: 0,
   },
   {
     name: 'Her King & His Queen Couple Link Bracelet Set (Black & Rose Gold)',
@@ -674,7 +674,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 18,
+    salesCount: 0,
   },
   // Anime Statues (7 Demon Slayer Chibi Statues @ ₹350)
   {
@@ -698,7 +698,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 48,
+    salesCount: 0,
   },
   {
     name: 'Kanao Tsuyuri Chibi Anime Statue',
@@ -721,7 +721,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 34,
+    salesCount: 0,
   },
   {
     name: 'Mitsuri Kanroji Chibi Anime Statue',
@@ -744,7 +744,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 39,
+    salesCount: 0,
   },
   {
     name: 'Shinobu Kocho Chibi Anime Statue',
@@ -767,7 +767,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 42,
+    salesCount: 0,
   },
   {
     name: 'Giyu Tomioka Chibi Anime Statue',
@@ -790,7 +790,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 36,
+    salesCount: 0,
   },
   {
     name: 'Kyojuro Rengoku Chibi Anime Statue',
@@ -813,7 +813,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 45,
+    salesCount: 0,
   },
   {
     name: 'Zenitsu Agatsuma Chibi Anime Statue',
@@ -836,7 +836,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 38,
+    salesCount: 0,
   },
   {
     name: 'Nezuko Kamado Chibi Anime Statue',
@@ -859,7 +859,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 52,
+    salesCount: 0,
   },
   {
     name: 'Sakura Spirit Chibi Anime Statue',
@@ -884,7 +884,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 64,
+    salesCount: 0,
   },
   {
     name: 'Moonlit Shrine Collector Anime Statue',
@@ -906,7 +906,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 28,
+    salesCount: 0,
   },
   // Anime Keychains
   {
@@ -932,7 +932,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 58,
+    salesCount: 0,
   },
   {
     name: 'Celestial Katana Enamel Keychain',
@@ -954,7 +954,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 31,
+    salesCount: 0,
   },
   // Bottles (5 Cute 3D Animal Head Bottles @ ₹200)
   {
@@ -978,7 +978,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 44,
+    salesCount: 0,
   },
   {
     name: 'Cute 3D Panda Head Water Bottle (Black)',
@@ -1001,7 +1001,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 41,
+    salesCount: 0,
   },
   {
     name: 'Cute 3D Dinosaur Head Water Bottle (Green)',
@@ -1024,7 +1024,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 35,
+    salesCount: 0,
   },
   {
     name: 'Kawaii Panda & Citrus Print 3D Water Bottle (White)',
@@ -1047,7 +1047,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 33,
+    salesCount: 0,
   },
   {
     name: 'Cute 3D Unicorn Head Water Bottle (Lavender)',
@@ -1070,7 +1070,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 46,
+    salesCount: 0,
   },
   // Bottles (Existing)
   {
@@ -1096,7 +1096,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 49,
+    salesCount: 0,
   },
   {
     name: 'Soft Lavender Aesthetic Sipper Bottle',
@@ -1118,7 +1118,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 22,
+    salesCount: 0,
   },
   // Lamps
   {
@@ -1144,7 +1144,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 54,
+    salesCount: 0,
   },
   {
     name: 'Crescent Moon Ambient Desk Lamp',
@@ -1166,7 +1166,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 27,
+    salesCount: 0,
   },
   {
     name: 'Cristiano Ronaldo #7 Portugal Football Keychain',
@@ -1187,7 +1187,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 19,
+    salesCount: 0,
   },
   {
     name: '3D Batmobile & Batman Logo Metal Keychain',
@@ -1208,7 +1208,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 22,
+    salesCount: 0,
   },
   {
     name: 'Shinchan & Shiro Enamel Metal Keychain',
@@ -1229,7 +1229,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 24,
+    salesCount: 0,
   },
   {
     name: 'Deadpool Mask & Crossed Swords Metal Keychain',
@@ -1250,7 +1250,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 26,
+    salesCount: 0,
   },
   {
     name: 'Monkey D. Luffy Straw Hat One Piece Keychain',
@@ -1271,7 +1271,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 31,
+    salesCount: 0,
   },
   {
     name: 'Triple Charm Chibi Anime Metal Keychain',
@@ -1292,7 +1292,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 18,
+    salesCount: 0,
   },
   {
     name: 'Pikachu & Pokéball Enamel Metal Keychain',
@@ -1313,7 +1313,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 29,
+    salesCount: 0,
   },
   {
     name: 'Batman Tumbler Batmobile Yellow-Ring Keychain',
@@ -1334,7 +1334,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 21,
+    salesCount: 0,
   },
   {
     name: 'Emerald Green Anime Katana Keychain',
@@ -1355,7 +1355,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 15,
+    salesCount: 0,
   },
   {
     name: 'Crimson Red & Gold Anime Katana Keychain',
@@ -1376,7 +1376,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 18,
+    salesCount: 0,
   },
   {
     name: 'Cobalt Blue & Gold Anime Katana Keychain',
@@ -1397,7 +1397,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 14,
+    salesCount: 0,
   },
   {
     name: 'Black & White Crest Anime Katana Keychain',
@@ -1418,7 +1418,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 17,
+    salesCount: 0,
   },
   {
     name: 'Snow White & Red Anime Katana Keychain',
@@ -1439,7 +1439,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 16,
+    salesCount: 0,
   },
   {
     name: 'Peach Sleepy Shinchan Spiral Notebook',
@@ -1460,7 +1460,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 22,
+    salesCount: 0,
   },
   {
     name: 'Pink Dino Shinchan Spiral Notebook',
@@ -1481,7 +1481,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 20,
+    salesCount: 0,
   },
   {
     name: 'Blue Duck Shinchan Spiral Notebook',
@@ -1502,7 +1502,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 19,
+    salesCount: 0,
   },
   {
     name: 'Lavender Dino Shinchan Spiral Notebook',
@@ -1523,7 +1523,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 21,
+    salesCount: 0,
   },
   {
     name: 'Silver Winged Sword & Red Heart Ring',
@@ -1544,7 +1544,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 15,
+    salesCount: 0,
   },
   {
     name: 'Oxidized Gothic Crown & Red Heart Cross Ring',
@@ -1565,7 +1565,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 19,
+    salesCount: 0,
   },
   {
     name: 'Oxidized Silver Gothic Cross Open Ring',
@@ -1586,7 +1586,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 14,
+    salesCount: 0,
   },
   {
     name: 'Oxidized Silver Openwork Spider Ring',
@@ -1607,7 +1607,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 13,
+    salesCount: 0,
   },
   {
     name: 'Oxidized Black Sword & Red Heart Filigree Ring',
@@ -1628,7 +1628,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 17,
+    salesCount: 0,
   },
   {
     name: 'Crimson Crescent Moon & Thorny Vine Ring',
@@ -1649,7 +1649,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 16,
+    salesCount: 0,
   },
   {
     name: 'Festive Wreath, Tree & Stocking Gold Charm Necklace',
@@ -1670,7 +1670,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 14,
+    salesCount: 0,
   },
   {
     name: 'Santa Claus, Jingle Bells & Pearl Multi-Charm Necklace',
@@ -1691,7 +1691,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 16,
+    salesCount: 0,
   },
   {
     name: 'Cute Gingerbread Man Gold Link Charm Necklace',
@@ -1712,7 +1712,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 15,
+    salesCount: 0,
   },
   {
     name: 'Half-Pearl & Gold Chain Santa Charm Choker Necklace',
@@ -1733,7 +1733,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 18,
+    salesCount: 0,
   },
   {
     name: 'Running Santa, Butterfly & Bow Gold Charm Necklace',
@@ -1754,7 +1754,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 13,
+    salesCount: 0,
   },
   {
     name: 'Reindeer, Snowman & Festive Charm Gold Chain Necklace',
@@ -1775,7 +1775,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 17,
+    salesCount: 0,
   },
   {
     name: 'Super Saiyan Rosé Vegeta Mini Statue',
@@ -1796,7 +1796,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 15,
+    salesCount: 0,
   },
   {
     name: 'Super Saiyan Blue Goku Mini Statue',
@@ -1817,7 +1817,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 22,
+    salesCount: 0,
   },
   {
     name: 'Battle-Damaged Super Saiyan Goku Mini Statue',
@@ -1838,7 +1838,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 19,
+    salesCount: 0,
   },
   {
     name: 'Perfect Cell Mini Anime Statue',
@@ -1859,7 +1859,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 14,
+    salesCount: 0,
   },
   {
     name: 'Super Saiyan Blue Vegeta Mini Statue',
@@ -1880,7 +1880,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 18,
+    salesCount: 0,
   },
   {
     name: 'Meta-Cooler Metallic Teal Mini Anime Statue',
@@ -1901,7 +1901,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 13,
+    salesCount: 0,
   },
   {
     name: 'Glowing Golden Lantern & Pearl Drop Earrings',
@@ -1922,7 +1922,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 16,
+    salesCount: 0,
   },
   // Crochet Keychains
   {
@@ -1948,7 +1948,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 44,
+    salesCount: 0,
   },
   {
     name: 'Mini Crochet Cloud & Tulip Bag Charm',
@@ -1970,7 +1970,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 19,
+    salesCount: 0,
   },
   // Crochet Flowers
   {
@@ -1996,7 +1996,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 1,
-    salesCount: 61,
+    salesCount: 0,
   },
   {
     name: 'Single Stem Crochet Rose Keepsake',
@@ -2018,7 +2018,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 24,
+    salesCount: 0,
   },
   // Crochet Hair Accessories
   {
@@ -2044,7 +2044,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 37,
+    salesCount: 0,
   },
   {
     name: 'Ruffled Lavender Crochet Scrunchie',
@@ -2066,7 +2066,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 21,
+    salesCount: 0,
   },
   {
     name: 'Glowing Golden Lantern & Pearl Drop Earrings',
@@ -2087,7 +2087,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 16,
+    salesCount: 0,
   },
   // Handmade Bags (4 New ₹299 Knit Mini Sling Bags)
   {
@@ -2111,7 +2111,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 47,
+    salesCount: 0,
   },
   {
     name: 'Blush Pink & Red Hearts Knit Mini Sling Bag',
@@ -2134,7 +2134,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 43,
+    salesCount: 0,
   },
   {
     name: 'Royal Blue & Aqua Argyle Knit Mini Crossbody Bag',
@@ -2157,7 +2157,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 36,
+    salesCount: 0,
   },
   {
     name: 'Cute Penguin Motif Cream Knit Mini Sling Bag',
@@ -2180,7 +2180,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 39,
+    salesCount: 0,
   },
   // Handmade Bags (Existing)
   {
@@ -2206,7 +2206,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 33,
+    salesCount: 0,
   },
   {
     name: 'Pearl Handle Mini Crochet Sling Bag',
@@ -2228,7 +2228,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 18,
+    salesCount: 0,
   },
   // Toys
   {
@@ -2254,7 +2254,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 41,
+    salesCount: 0,
   },
   {
     name: 'Cozy Cream Bear Desk Plushie',
@@ -2276,7 +2276,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 25,
+    salesCount: 0,
   },
   // Stationery
   {
@@ -2302,7 +2302,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 1,
-    salesCount: 39,
+    salesCount: 0,
   },
   {
     name: 'Little Joys Undated Aesthetic Planner',
@@ -2324,7 +2324,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 23,
+    salesCount: 0,
   },
   // Keychains (5 Couple Keychain Sets @ ₹189)
   {
@@ -2346,7 +2346,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 1,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 32,
+    salesCount: 0,
   },
   {
     name: 'Cozy Winter Knit Couple Keychain Set',
@@ -2367,7 +2367,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 28,
+    salesCount: 0,
   },
   {
     name: 'Bear-Ear Beanie & Blue Cap Couple Keychain Set',
@@ -2388,7 +2388,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 26,
+    salesCount: 0,
   },
   {
     name: 'Pink Dress & Purple Suit Couple Keychain Set',
@@ -2409,7 +2409,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 29,
+    salesCount: 0,
   },
   {
     name: 'Yellow Bucket Hat Summer Couple Keychain Set',
@@ -2430,7 +2430,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 27,
+    salesCount: 0,
   },
   {
     name: 'Cristiano Ronaldo #7 Portugal Football Keychain',
@@ -2451,7 +2451,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 19,
+    salesCount: 0,
   },
   {
     name: '3D Batmobile & Batman Logo Metal Keychain',
@@ -2472,7 +2472,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 22,
+    salesCount: 0,
   },
   {
     name: 'Shinchan & Shiro Enamel Metal Keychain',
@@ -2493,7 +2493,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 24,
+    salesCount: 0,
   },
   {
     name: 'Deadpool Mask & Crossed Swords Metal Keychain',
@@ -2514,7 +2514,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 26,
+    salesCount: 0,
   },
   {
     name: 'Monkey D. Luffy Straw Hat One Piece Keychain',
@@ -2535,7 +2535,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 31,
+    salesCount: 0,
   },
   {
     name: 'Triple Charm Chibi Anime Metal Keychain',
@@ -2556,7 +2556,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 18,
+    salesCount: 0,
   },
   {
     name: 'Pikachu & Pokéball Enamel Metal Keychain',
@@ -2577,7 +2577,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 29,
+    salesCount: 0,
   },
   {
     name: 'Batman Tumbler Batmobile Yellow-Ring Keychain',
@@ -2598,7 +2598,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 21,
+    salesCount: 0,
   },
   {
     name: 'Emerald Green Anime Katana Keychain',
@@ -2619,7 +2619,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 15,
+    salesCount: 0,
   },
   {
     name: 'Crimson Red & Gold Anime Katana Keychain',
@@ -2640,7 +2640,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 18,
+    salesCount: 0,
   },
   {
     name: 'Cobalt Blue & Gold Anime Katana Keychain',
@@ -2661,7 +2661,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 14,
+    salesCount: 0,
   },
   {
     name: 'Black & White Crest Anime Katana Keychain',
@@ -2682,7 +2682,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 17,
+    salesCount: 0,
   },
   {
     name: 'Snow White & Red Anime Katana Keychain',
@@ -2703,7 +2703,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 16,
+    salesCount: 0,
   },
   {
     name: 'Peach Sleepy Shinchan Spiral Notebook',
@@ -2724,7 +2724,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 22,
+    salesCount: 0,
   },
   {
     name: 'Pink Dino Shinchan Spiral Notebook',
@@ -2745,7 +2745,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 20,
+    salesCount: 0,
   },
   {
     name: 'Blue Duck Shinchan Spiral Notebook',
@@ -2766,7 +2766,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 19,
+    salesCount: 0,
   },
   {
     name: 'Lavender Dino Shinchan Spiral Notebook',
@@ -2787,7 +2787,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 21,
+    salesCount: 0,
   },
   {
     name: 'Silver Winged Sword & Red Heart Ring',
@@ -2808,7 +2808,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 15,
+    salesCount: 0,
   },
   {
     name: 'Oxidized Gothic Crown & Red Heart Cross Ring',
@@ -2829,7 +2829,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 19,
+    salesCount: 0,
   },
   {
     name: 'Oxidized Silver Gothic Cross Open Ring',
@@ -2850,7 +2850,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 14,
+    salesCount: 0,
   },
   {
     name: 'Oxidized Silver Openwork Spider Ring',
@@ -2871,7 +2871,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 13,
+    salesCount: 0,
   },
   {
     name: 'Oxidized Black Sword & Red Heart Filigree Ring',
@@ -2892,7 +2892,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 17,
+    salesCount: 0,
   },
   {
     name: 'Crimson Crescent Moon & Thorny Vine Ring',
@@ -2913,7 +2913,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 16,
+    salesCount: 0,
   },
   {
     name: 'Festive Wreath, Tree & Stocking Gold Charm Necklace',
@@ -2934,7 +2934,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 14,
+    salesCount: 0,
   },
   {
     name: 'Santa Claus, Jingle Bells & Pearl Multi-Charm Necklace',
@@ -2955,7 +2955,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 16,
+    salesCount: 0,
   },
   {
     name: 'Cute Gingerbread Man Gold Link Charm Necklace',
@@ -2976,7 +2976,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 15,
+    salesCount: 0,
   },
   {
     name: 'Half-Pearl & Gold Chain Santa Charm Choker Necklace',
@@ -2997,7 +2997,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 18,
+    salesCount: 0,
   },
   {
     name: 'Running Santa, Butterfly & Bow Gold Charm Necklace',
@@ -3018,7 +3018,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 13,
+    salesCount: 0,
   },
   {
     name: 'Reindeer, Snowman & Festive Charm Gold Chain Necklace',
@@ -3039,7 +3039,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 17,
+    salesCount: 0,
   },
   {
     name: 'Super Saiyan Rosé Vegeta Mini Statue',
@@ -3060,7 +3060,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 15,
+    salesCount: 0,
   },
   {
     name: 'Super Saiyan Blue Goku Mini Statue',
@@ -3081,7 +3081,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 22,
+    salesCount: 0,
   },
   {
     name: 'Battle-Damaged Super Saiyan Goku Mini Statue',
@@ -3102,7 +3102,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 19,
+    salesCount: 0,
   },
   {
     name: 'Perfect Cell Mini Anime Statue',
@@ -3123,7 +3123,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 14,
+    salesCount: 0,
   },
   {
     name: 'Super Saiyan Blue Vegeta Mini Statue',
@@ -3144,7 +3144,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 18,
+    salesCount: 0,
   },
   {
     name: 'Meta-Cooler Metallic Teal Mini Anime Statue',
@@ -3165,7 +3165,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 13,
+    salesCount: 0,
   },
   {
     name: 'Glowing Golden Lantern & Pearl Drop Earrings',
@@ -3186,7 +3186,7 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isBestseller: 0,
     isNewArrival: 1,
     isPersonalisable: 0,
-    salesCount: 16,
+    salesCount: 0,
   },
 ];
 
@@ -3244,6 +3244,7 @@ export function ensureCatalogueHierarchyAndSampleProducts(db: DatabaseSync): voi
     );
     DELETE FROM orders WHERE order_number IN ('SN-2044','SN-2045','SN-2046','SN-2047','SN-2048','SN-2049') OR customer_email LIKE '%@example.in';
     DELETE FROM customers WHERE email LIKE '%@example.in';
+    DELETE FROM support_messages WHERE email LIKE '%@example.in';
     UPDATE products SET sales_count = 0 WHERE id NOT IN (SELECT DISTINCT product_id FROM order_items WHERE product_id IS NOT NULL);
   `);
 
@@ -3335,9 +3336,14 @@ export function ensureCatalogueHierarchyAndSampleProducts(db: DatabaseSync): voi
       p.isBestseller,
       p.isNewArrival,
       p.isPersonalisable,
-      p.salesCount,
+      0,
       now,
       now
     );
   }
+
+  db.exec(`
+    UPDATE products SET sales_count = 0
+    WHERE id NOT IN (SELECT DISTINCT product_id FROM order_items WHERE product_id IS NOT NULL);
+  `);
 }

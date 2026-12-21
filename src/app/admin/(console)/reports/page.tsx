@@ -10,7 +10,9 @@ export default async function AdminReportsPage() {
   await requireAdminPage('reports');
   const analytics = getDashboardAnalytics('all');
   const orders = listAdminOrders();
-  const topProducts = listProducts({ includeInactive: true, sort: 'bestselling' }).slice(0, 6);
+  const topProducts = listProducts({ includeInactive: true, sort: 'bestselling' })
+    .filter((p) => p.sales_count > 0)
+    .slice(0, 6);
 
   const pendingPaymentOrders = orders.filter(
     (o) => o.payment_status !== 'paid' && o.status !== 'cancelled' && o.status !== 'returned'
@@ -113,24 +115,30 @@ export default async function AdminReportsPage() {
             <h2 className="font-title text-title-md">Top Selling Pieces</h2>
           </div>
           <div className="divide-y divide-outline-variant">
-            {topProducts.map((p) => (
-              <div key={p.id} className="p-gutter-md flex items-center justify-between gap-2">
-                <div>
-                  <p className="font-medium text-body-sm">{p.name}</p>
-                  <p className="font-label text-label-sm text-on-surface-variant">
-                    {p.category_name} · SKU {p.sku}
-                  </p>
+            {topProducts.length === 0 ? (
+              <p className="p-gutter-md font-body text-body-sm text-on-surface-variant">
+                No sales recorded yet. Top selling pieces will appear here once real orders are placed.
+              </p>
+            ) : (
+              topProducts.map((p) => (
+                <div key={p.id} className="p-gutter-md flex items-center justify-between gap-2">
+                  <div>
+                    <p className="font-medium text-body-sm">{p.name}</p>
+                    <p className="font-label text-label-sm text-on-surface-variant">
+                      {p.category_name} · SKU {p.sku}
+                    </p>
+                  </div>
+                  <div className="text-right">
+                    <p className="font-title text-body-md font-semibold tabular-nums">
+                      {p.sales_count} sold
+                    </p>
+                    <p className="font-label text-label-sm text-on-surface-variant tabular-nums">
+                      {formatINR(p.price)} each
+                    </p>
+                  </div>
                 </div>
-                <div className="text-right">
-                  <p className="font-title text-body-md font-semibold tabular-nums">
-                    {p.sales_count} sold
-                  </p>
-                  <p className="font-label text-label-sm text-on-surface-variant tabular-nums">
-                    {formatINR(p.price)} each
-                  </p>
-                </div>
-              </div>
-            ))}
+              ))
+            )}
           </div>
         </div>
       </section>

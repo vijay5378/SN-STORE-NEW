@@ -74,9 +74,8 @@ export function TrackOrderClient({
         </p>
         <h1 className="font-headline text-headline-lg text-on-surface mb-2">Track Your Order</h1>
         <p className="font-body text-body-md text-on-surface-variant">
-          Enter your SN STORE order number (for example, <span className="font-medium">SN-2049</span>{' '}
-          or <span className="font-medium">SN-2048</span>) and email or phone number to check live
-          packing and courier updates.
+          Enter your SN STORE order number and email or phone number to check live packing and
+          courier updates.
         </p>
       </div>
 
@@ -91,7 +90,7 @@ export function TrackOrderClient({
             required
             value={orderNumber}
             onChange={(e) => setOrderNumber(e.target.value)}
-            placeholder="e.g. SN-2049"
+            placeholder="e.g. SN-1001"
             className="rounded-sm border border-outline-variant bg-surface px-3 py-2.5 text-body-md uppercase focus:border-primary focus:outline-none"
           />
         </label>

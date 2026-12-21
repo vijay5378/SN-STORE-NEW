@@ -236,7 +236,7 @@ const MULTI_CATEGORY_PRODUCTS: SeedProductSpec[] = [
     is_new_arrival: 1,
     is_personalisable: 0,
     is_gift_box_eligible: 1,
-    sales_count: 46,
+    sales_count: 0,
   },
   {
     name: 'Moonlit Shrine Collector Figurine',
@@ -260,7 +260,7 @@ const MULTI_CATEGORY_PRODUCTS: SeedProductSpec[] = [
     is_new_arrival: 1,
     is_personalisable: 0,
     is_gift_box_eligible: 1,
-    sales_count: 24,
+    sales_count: 0,
   },
   {
     name: 'Mini Desk Buddy Figurine',
@@ -284,7 +284,7 @@ const MULTI_CATEGORY_PRODUCTS: SeedProductSpec[] = [
     is_new_arrival: 0,
     is_personalisable: 0,
     is_gift_box_eligible: 1,
-    sales_count: 35,
+    sales_count: 0,
   },
   {
     name: 'Sakura Enamel Pin & Charm Set',
@@ -311,7 +311,7 @@ const MULTI_CATEGORY_PRODUCTS: SeedProductSpec[] = [
     is_new_arrival: 1,
     is_personalisable: 0,
     is_gift_box_eligible: 1,
-    sales_count: 42,
+    sales_count: 0,
   },
   {
     name: 'Pastel Acrylic Character Standee',
@@ -335,7 +335,7 @@ const MULTI_CATEGORY_PRODUCTS: SeedProductSpec[] = [
     is_new_arrival: 1,
     is_personalisable: 0,
     is_gift_box_eligible: 1,
-    sales_count: 28,
+    sales_count: 0,
   },
   {
     name: 'Embroidered Character Mini Pouch',
@@ -359,7 +359,7 @@ const MULTI_CATEGORY_PRODUCTS: SeedProductSpec[] = [
     is_new_arrival: 0,
     is_personalisable: 1,
     is_gift_box_eligible: 1,
-    sales_count: 31,
+    sales_count: 0,
   },
   {
     name: 'Pastel Horizon Framed Art Print',
@@ -386,7 +386,7 @@ const MULTI_CATEGORY_PRODUCTS: SeedProductSpec[] = [
     is_new_arrival: 1,
     is_personalisable: 0,
     is_gift_box_eligible: 0,
-    sales_count: 33,
+    sales_count: 0,
   },
   {
     name: 'Botanical Scenic Poster Duo (Unframed)',
@@ -410,7 +410,7 @@ const MULTI_CATEGORY_PRODUCTS: SeedProductSpec[] = [
     is_new_arrival: 1,
     is_personalisable: 0,
     is_gift_box_eligible: 1,
-    sales_count: 25,
+    sales_count: 0,
   },
   {
     name: 'Ceramic Trinket & Desk Catchall Tray',
@@ -434,7 +434,7 @@ const MULTI_CATEGORY_PRODUCTS: SeedProductSpec[] = [
     is_new_arrival: 0,
     is_personalisable: 0,
     is_gift_box_eligible: 1,
-    sales_count: 29,
+    sales_count: 0,
   },
   {
     name: 'Pearl Accent Blush Claw Clip',
@@ -461,7 +461,7 @@ const MULTI_CATEGORY_PRODUCTS: SeedProductSpec[] = [
     is_new_arrival: 1,
     is_personalisable: 0,
     is_gift_box_eligible: 1,
-    sales_count: 54,
+    sales_count: 0,
   },
   {
     name: 'Mulberry Silk Scrunchie Duo',
@@ -485,7 +485,7 @@ const MULTI_CATEGORY_PRODUCTS: SeedProductSpec[] = [
     is_new_arrival: 1,
     is_personalisable: 0,
     is_gift_box_eligible: 1,
-    sales_count: 39,
+    sales_count: 0,
   },
   {
     name: 'Quilted Lavender Vanity & Bag Pouch',
@@ -509,7 +509,7 @@ const MULTI_CATEGORY_PRODUCTS: SeedProductSpec[] = [
     is_new_arrival: 1,
     is_personalisable: 1,
     is_gift_box_eligible: 1,
-    sales_count: 27,
+    sales_count: 0,
   },
 ];
 
@@ -668,7 +668,7 @@ const CURATED_ANIME_HAMPER: SeedProductSpec = {
   is_new_arrival: 1,
   is_personalisable: 1,
   is_gift_box_eligible: 0,
-  sales_count: 32,
+  sales_count: 0,
 };
 
 function runIdempotentRefinementMigration(db: DatabaseSync): void {
@@ -1091,7 +1091,7 @@ export function seedIfEmpty(db: DatabaseSync): void {
       is_new_arrival: 0,
       is_personalisable: 1,
       is_gift_box_eligible: 1,
-      sales_count: 64,
+      sales_count: 0,
     },
     {
       name: 'Heart Layered Necklace',
@@ -1118,7 +1118,7 @@ export function seedIfEmpty(db: DatabaseSync): void {
       is_new_arrival: 0,
       is_personalisable: 0,
       is_gift_box_eligible: 1,
-      sales_count: 42,
+      sales_count: 0,
     },
     {
       name: 'Pearl Drop Necklace',
@@ -1142,7 +1142,7 @@ export function seedIfEmpty(db: DatabaseSync): void {
       is_new_arrival: 1,
       is_personalisable: 0,
       is_gift_box_eligible: 1,
-      sales_count: 37,
+      sales_count: 0,
     },
     {
       name: 'Golden Hoop Earrings',
@@ -1169,7 +1169,7 @@ export function seedIfEmpty(db: DatabaseSync): void {
       is_new_arrival: 0,
       is_personalisable: 0,
       is_gift_box_eligible: 1,
-      sales_count: 58,
+      sales_count: 0,
     },
     {
       name: 'Pearl Stud Earrings',
@@ -1193,7 +1193,7 @@ export function seedIfEmpty(db: DatabaseSync): void {
       is_new_arrival: 0,
       is_personalisable: 0,
       is_gift_box_eligible: 1,
-      sales_count: 45,
+      sales_count: 0,
     },
     {
       name: 'Korean Flower Earrings',
@@ -1220,7 +1220,7 @@ export function seedIfEmpty(db: DatabaseSync): void {
       is_new_arrival: 1,
       is_personalisable: 0,
       is_gift_box_eligible: 1,
-      sales_count: 31,
+      sales_count: 0,
     },
     {
       name: 'Rose Gold Bracelet',
@@ -1244,7 +1244,7 @@ export function seedIfEmpty(db: DatabaseSync): void {
       is_new_arrival: 0,
       is_personalisable: 1,
       is_gift_box_eligible: 1,
-      sales_count: 51,
+      sales_count: 0,
     },
     {
       name: 'Charm Bracelet',
@@ -1271,7 +1271,7 @@ export function seedIfEmpty(db: DatabaseSync): void {
       is_new_arrival: 1,
       is_personalisable: 1,
       is_gift_box_eligible: 1,
-      sales_count: 27,
+      sales_count: 0,
     },
     {
       name: 'Pearl Beaded Bracelet',
@@ -1295,7 +1295,7 @@ export function seedIfEmpty(db: DatabaseSync): void {
       is_new_arrival: 0,
       is_personalisable: 0,
       is_gift_box_eligible: 1,
-      sales_count: 23,
+      sales_count: 0,
     },
     ...REAL_RING_PRODUCTS,
     {
@@ -1323,7 +1323,7 @@ export function seedIfEmpty(db: DatabaseSync): void {
       is_new_arrival: 0,
       is_personalisable: 1,
       is_gift_box_eligible: 0,
-      sales_count: 47,
+      sales_count: 0,
     },
     {
       name: 'Luxury Self-Care Hamper',
@@ -1350,7 +1350,7 @@ export function seedIfEmpty(db: DatabaseSync): void {
       is_new_arrival: 0,
       is_personalisable: 1,
       is_gift_box_eligible: 0,
-      sales_count: 53,
+      sales_count: 0,
     },
     {
       name: 'Anniversary Special Hamper',
@@ -1374,7 +1374,7 @@ export function seedIfEmpty(db: DatabaseSync): void {
       is_new_arrival: 0,
       is_personalisable: 1,
       is_gift_box_eligible: 0,
-      sales_count: 38,
+      sales_count: 0,
     },
     {
       name: 'Personalised Keepsake Hamper',
@@ -1401,7 +1401,7 @@ export function seedIfEmpty(db: DatabaseSync): void {
       is_new_arrival: 1,
       is_personalisable: 1,
       is_gift_box_eligible: 0,
-      sales_count: 41,
+      sales_count: 0,
     },
     {
       name: 'Engraved Keepsake Locket',
@@ -1428,7 +1428,7 @@ export function seedIfEmpty(db: DatabaseSync): void {
       is_new_arrival: 1,
       is_personalisable: 1,
       is_gift_box_eligible: 1,
-      sales_count: 26,
+      sales_count: 0,
     },
     CURATED_ANIME_HAMPER,
     ...MULTI_CATEGORY_PRODUCTS.filter((x) => !x.sku.startsWith('SN-DEC-')),
@@ -1492,7 +1492,7 @@ export function seedIfEmpty(db: DatabaseSync): void {
       p.is_personalisable,
       p.is_gift_box_eligible,
       p.is_demo_inventory ?? 1,
-      p.sales_count,
+      0, // sales_count starts at 0 — calculated strictly from real orders
       ts,
       ts
     );
@@ -1567,387 +1567,9 @@ export function seedIfEmpty(db: DatabaseSync): void {
     daysAgoIso(10)
   );
 
-  // 5. Seed Sample Customers & Orders (for multi-day analytics, tracking & admin demo)
-  const insertCustomer = db.prepare(`
-    INSERT INTO customers (name, email, phone, city, state, total_orders, total_spent, last_order_at, created_at)
-    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
-  `);
-
-  const sampleCustomers = [
-    {
-      name: 'Ananya Sharma',
-      email: 'ananya.sharma@example.in',
-      phone: '+91 98201 44510',
-      city: 'Mumbai',
-      state: 'Maharashtra',
-      total_orders: 1,
-      total_spent: 1618,
-      last_order_at: daysAgoIso(1),
-    },
-    {
-      name: 'Meera Nair',
-      email: 'meera.nair@example.in',
-      phone: '+91 98450 32118',
-      city: 'Bengaluru',
-      state: 'Karnataka',
-      total_orders: 2,
-      total_spent: 2598,
-      last_order_at: daysAgoIso(3),
-    },
-    {
-      name: 'Rhea Kapoor',
-      email: 'rhea.kapoor@example.in',
-      phone: '+91 98111 77420',
-      city: 'New Delhi',
-      state: 'Delhi',
-      total_orders: 1,
-      total_spent: 999,
-      last_order_at: daysAgoIso(2),
-    },
-    {
-      name: 'Kavya Iyer',
-      email: 'kavya.iyer@example.in',
-      phone: '+91 98402 61209',
-      city: 'Chennai',
-      state: 'Tamil Nadu',
-      total_orders: 1,
-      total_spent: 1499,
-      last_order_at: daysAgoIso(6),
-    },
-    {
-      name: 'Diya Deshmukh',
-      email: 'diya.deshmukh@example.in',
-      phone: '+91 97654 88321',
-      city: 'Pune',
-      state: 'Maharashtra',
-      total_orders: 1,
-      total_spent: 1148,
-      last_order_at: daysAgoIso(11),
-    },
-  ];
-
-  const customerIds: Record<string, number> = {};
-  for (const c of sampleCustomers) {
-    const res = insertCustomer.run(
-      c.name,
-      c.email,
-      c.phone,
-      c.city,
-      c.state,
-      c.total_orders,
-      c.total_spent,
-      c.last_order_at,
-      daysAgoIso(20)
-    );
-    customerIds[c.email] = Number(res.lastInsertRowid);
-  }
-
-  const insertOrder = db.prepare(`
-    INSERT INTO orders (
-      order_number, customer_id, customer_name, customer_email, customer_phone,
-      address_line1, address_line2, locality, city, state, pincode, landmark,
-      payment_method, payment_status, status, subtotal, shipping_fee, discount_amount,
-      coupon_code, total, gift_message, courier_name, tracking_number, is_demo,
-      created_at, updated_at
-    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1, ?, ?)
-  `);
-
-  const insertOrderItem = db.prepare(`
-    INSERT INTO order_items (
-      order_id, product_id, item_type, name, sku, variant, image,
-      unit_price, quantity, line_total, personalisation_note, custom_box_json
-    ) VALUES (?, ?, 'product', ?, ?, ?, ?, ?, ?, ?, ?, NULL)
-  `);
-
-  const insertHistory = db.prepare(`
-    INSERT INTO order_status_history (order_id, status, note, updated_by, created_at)
-    VALUES (?, ?, ?, ?, ?)
-  `);
-
-  const sampleOrders = [
-    {
-      order_number: 'SN-2049',
-      email: 'ananya.sharma@example.in',
-      name: 'Ananya Sharma',
-      phone: '+91 98201 44510',
-      line1: 'Flat 402, Gulmohar Heights',
-      line2: 'Pali Hill Road',
-      locality: 'Bandra West',
-      city: 'Mumbai',
-      state: 'Maharashtra',
-      pincode: '400050',
-      landmark: 'Near Bandra Gymkhana',
-      payment_method: 'pending_payment',
-      payment_status: 'unpaid',
-      status: 'processing',
-      subtotal: 1798,
-      shipping_fee: 0,
-      discount_amount: 180,
-      coupon_code: 'MEMORIES10',
-      total: 1618,
-      gift_message: 'Happy Birthday, Tara! Wishing you a year of little joys.',
-      courier_name: 'Delhivery Boutique',
-      tracking_number: '',
-      daysAgo: 1,
-      items: [
-        { slug: 'minimal-gold-pendant-necklace', qty: 1, variant: 'Warm Gold' },
-        { slug: 'luxury-self-care-hamper', qty: 1, variant: 'Lavender Velvet' },
-      ],
-      history: [
-        { status: 'pending', note: 'Order placed online (pending payment)', by: 'Customer', daysAgo: 1 },
-        { status: 'confirmed', note: 'Confirmed by SN STORE studio', by: 'Atelier Admin', daysAgo: 1 },
-        { status: 'processing', note: 'Handwriting gift card & ribbon packing', by: 'Atelier Admin', daysAgo: 0.4 },
-      ],
-    },
-    {
-      order_number: 'SN-2048',
-      email: 'meera.nair@example.in',
-      name: 'Meera Nair',
-      phone: '+91 98450 32118',
-      line1: '18, Indiranagar 12th Main',
-      line2: 'HAL 2nd Stage',
-      locality: 'Indiranagar',
-      city: 'Bengaluru',
-      state: 'Karnataka',
-      pincode: '560038',
-      landmark: 'Opp. Toit',
-      payment_method: 'pending_payment',
-      payment_status: 'unpaid',
-      status: 'delivered',
-      subtotal: 1799,
-      shipping_fee: 0,
-      discount_amount: 0,
-      coupon_code: null,
-      total: 1799,
-      gift_message: 'Happy 3rd Anniversary, love!',
-      courier_name: 'BlueDart Express',
-      tracking_number: 'BD84920144IN',
-      daysAgo: 5,
-      items: [{ slug: 'anniversary-special-hamper', qty: 1, variant: 'Blush & Rose Gold' }],
-      history: [
-        { status: 'pending', note: 'Order placed', by: 'Customer', daysAgo: 5 },
-        { status: 'confirmed', note: 'Studio order confirmed', by: 'Atelier Admin', daysAgo: 4.8 },
-        { status: 'processing', note: 'Packed with lavender wax seal', by: 'Atelier Admin', daysAgo: 4.3 },
-        { status: 'shipped', note: 'Dispatched via BlueDart Express', by: 'Atelier Admin', daysAgo: 3.5 },
-        { status: 'delivered', note: 'Delivered by courier partner', by: 'Courier Partner', daysAgo: 2 },
-      ],
-    },
-    {
-      order_number: 'SN-2047',
-      email: 'rhea.kapoor@example.in',
-      name: 'Rhea Kapoor',
-      phone: '+91 98111 77420',
-      line1: 'B-24 Greater Kailash Part I',
-      line2: '',
-      locality: 'GK-1',
-      city: 'New Delhi',
-      state: 'Delhi',
-      pincode: '110048',
-      landmark: 'Near M Block Market',
-      payment_method: 'pending_payment',
-      payment_status: 'unpaid',
-      status: 'shipped',
-      subtotal: 999,
-      shipping_fee: 0,
-      discount_amount: 0,
-      coupon_code: null,
-      total: 999,
-      gift_message: '',
-      courier_name: 'Delhivery Air',
-      tracking_number: 'DLV9928412IN',
-      daysAgo: 2,
-      items: [
-        { slug: 'heart-layered-necklace', qty: 1, variant: 'Champagne Gold' },
-        { slug: 'golden-hoop-earrings', qty: 1, variant: 'Classic Gold' },
-      ],
-      history: [
-        { status: 'pending', note: 'Order placed', by: 'Customer', daysAgo: 2 },
-        { status: 'confirmed', note: 'Verified via studio WhatsApp', by: 'Atelier Admin', daysAgo: 1.9 },
-        { status: 'processing', note: 'Jewellery inspected & packed', by: 'Atelier Admin', daysAgo: 1.5 },
-        { status: 'shipped', note: 'In transit to New Delhi hub', by: 'Atelier Admin', daysAgo: 1 },
-      ],
-    },
-    {
-      order_number: 'SN-2046',
-      email: 'kavya.iyer@example.in',
-      name: 'Kavya Iyer',
-      phone: '+91 98402 61209',
-      line1: '7, Boat Club Road',
-      line2: 'RA Puram',
-      locality: 'Adyar',
-      city: 'Chennai',
-      state: 'Tamil Nadu',
-      pincode: '600028',
-      landmark: '',
-      payment_method: 'pending_payment',
-      payment_status: 'unpaid',
-      status: 'delivered',
-      subtotal: 1499,
-      shipping_fee: 0,
-      discount_amount: 0,
-      coupon_code: null,
-      total: 1499,
-      gift_message: 'For Amma — Engraved initials K.I.',
-      courier_name: 'BlueDart Express',
-      tracking_number: 'BD84810023IN',
-      daysAgo: 8,
-      items: [{ slug: 'personalised-gift-box', qty: 1, variant: 'Rose Gold Locket' }],
-      history: [
-        { status: 'pending', note: 'Order placed', by: 'Customer', daysAgo: 8 },
-        { status: 'confirmed', note: 'Engraving specification approved', by: 'Atelier Admin', daysAgo: 7.5 },
-        { status: 'processing', note: 'Custom locket engraved & packed', by: 'Atelier Admin', daysAgo: 7 },
-        { status: 'shipped', note: 'Dispatched from Mumbai studio', by: 'Atelier Admin', daysAgo: 6.5 },
-        { status: 'delivered', note: 'Delivered in Chennai', by: 'Courier Partner', daysAgo: 4.5 },
-      ],
-    },
-    {
-      order_number: 'SN-2045',
-      email: 'diya.deshmukh@example.in',
-      name: 'Diya Deshmukh',
-      phone: '+91 97654 88321',
-      line1: '104, Koregaon Park Lane 5',
-      line2: '',
-      locality: 'Koregaon Park',
-      city: 'Pune',
-      state: 'Maharashtra',
-      pincode: '411001',
-      landmark: 'Near Osho Garden',
-      payment_method: 'pending_payment',
-      payment_status: 'unpaid',
-      status: 'delivered',
-      subtotal: 1148,
-      shipping_fee: 0,
-      discount_amount: 0,
-      coupon_code: null,
-      total: 1148,
-      gift_message: '',
-      courier_name: 'Delhivery Surface',
-      tracking_number: 'DLV9911034IN',
-      daysAgo: 12,
-      items: [
-        { slug: 'mini-birthday-hamper', qty: 1, variant: 'Blush Pink Box' },
-        { slug: 'korean-flower-earrings', qty: 1, variant: 'Blush Petal' },
-      ],
-      history: [
-        { status: 'pending', note: 'Order placed', by: 'Customer', daysAgo: 12 },
-        { status: 'confirmed', note: 'Confirmed', by: 'Atelier Admin', daysAgo: 11.7 },
-        { status: 'processing', note: 'Packed', by: 'Atelier Admin', daysAgo: 11.2 },
-        { status: 'shipped', note: 'Shipped to Pune', by: 'Atelier Admin', daysAgo: 10.5 },
-        { status: 'delivered', note: 'Delivered', by: 'Courier Partner', daysAgo: 9 },
-      ],
-    },
-    {
-      order_number: 'SN-2044',
-      email: 'meera.nair@example.in',
-      name: 'Meera Nair',
-      phone: '+91 98450 32118',
-      line1: '18, Indiranagar 12th Main',
-      line2: 'HAL 2nd Stage',
-      locality: 'Indiranagar',
-      city: 'Bengaluru',
-      state: 'Karnataka',
-      pincode: '560038',
-      landmark: 'Opp. Toit',
-      payment_method: 'pending_payment',
-      payment_status: 'unpaid',
-      status: 'delivered',
-      subtotal: 799,
-      shipping_fee: 0,
-      discount_amount: 0,
-      coupon_code: null,
-      total: 799,
-      gift_message: 'Little surprise for Maya',
-      courier_name: 'BlueDart Express',
-      tracking_number: 'BD84722100IN',
-      daysAgo: 16,
-      items: [
-        { slug: 'rose-gold-bracelet', qty: 1, variant: 'Rose Gold' },
-        { slug: 'twin-bead-open-ring-set', qty: 1, variant: 'Gold-Tone Finish' },
-      ],
-      history: [
-        { status: 'pending', note: 'Order placed', by: 'Customer', daysAgo: 16 },
-        { status: 'confirmed', note: 'Confirmed', by: 'Atelier Admin', daysAgo: 15.8 },
-        { status: 'delivered', note: 'Delivered', by: 'Courier Partner', daysAgo: 13 },
-      ],
-    },
-  ];
-
-  const prodLookup = db.prepare('SELECT id, name, sku, price, images_json FROM products WHERE slug = ?');
-
-  for (const ord of sampleOrders) {
-    const createdAt = daysAgoIso(ord.daysAgo);
-    const updatedAt = daysAgoIso(ord.history[ord.history.length - 1].daysAgo);
-    const ordRes = insertOrder.run(
-      ord.order_number,
-      customerIds[ord.email] ?? null,
-      ord.name,
-      ord.email,
-      ord.phone,
-      ord.line1,
-      ord.line2,
-      ord.locality,
-      ord.city,
-      ord.state,
-      ord.pincode,
-      ord.landmark,
-      ord.payment_method,
-      ord.payment_status,
-      ord.status,
-      ord.subtotal,
-      ord.shipping_fee,
-      ord.discount_amount,
-      ord.coupon_code,
-      ord.total,
-      ord.gift_message,
-      ord.courier_name,
-      ord.tracking_number,
-      createdAt,
-      updatedAt
-    );
-    const orderId = Number(ordRes.lastInsertRowid);
-
-    for (const item of ord.items) {
-      const pRow = prodLookup.get(item.slug) as
-        | { id: number; name: string; sku: string; price: number; images_json: string }
-        | undefined;
-      if (!pRow) continue;
-      const imgs = JSON.parse(pRow.images_json) as string[];
-      insertOrderItem.run(
-        orderId,
-        pRow.id,
-        pRow.name,
-        pRow.sku,
-        item.variant,
-        imgs[0] ?? '/images/hero-editorial.jpg',
-        pRow.price,
-        item.qty,
-        pRow.price * item.qty,
-        ord.gift_message
-      );
-    }
-
-    for (const h of ord.history) {
-      insertHistory.run(orderId, h.status, h.note, h.by, daysAgoIso(h.daysAgo));
-    }
-  }
-
+  // 5. Customers & Orders start empty — populated strictly from real checkouts.
   // 6. Customer Reviews start empty — only verified delivered orders can publish reviews.
-
-  // 7. Seed Support Inquiry
-  db.prepare(`
-    INSERT INTO support_messages (
-      name, email, phone, subject, order_number, message, status, admin_reply, created_at, updated_at
-    ) VALUES (?, ?, ?, ?, ?, ?, 'open', '', ?, ?)
-  `).run(
-    'Priya Kulkarni',
-    'priya.k@example.in',
-    '+91 98230 11842',
-    'Bulk wedding bridesmaid hampers inquiry',
-    '',
-    'Hello SN STORE team! Could you curate 12 blush-pink personalised gift hampers for a bridesmaid lunch next month?',
-    daysAgoIso(1),
-    daysAgoIso(1)
-  );
+  // 7. Support Inquiries start empty — populated strictly from real customer submissions.
 
   // 8. Seed Site Content & Store Settings
   const insertContent = db.prepare(`

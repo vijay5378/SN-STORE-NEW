@@ -179,7 +179,7 @@ export function ContactFormClient({
               type="text"
               value={orderNumber}
               onChange={(e) => setOrderNumber(e.target.value)}
-              placeholder="e.g. SN-2049"
+              placeholder="e.g. SN-1001"
               className="rounded-sm border border-outline-variant bg-surface px-3 py-2 text-body-md uppercase focus:border-primary focus:outline-none"
             />
           </label>
