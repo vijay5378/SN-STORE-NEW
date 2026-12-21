@@ -3230,7 +3230,11 @@ export function ensureCatalogueHierarchyAndSampleProducts(db: DatabaseSync): voi
       'Pearl Stud Earrings',
       'Sakura Enamel Pin & Charm Set',
       'Mini Desk Buddy Figurine',
-      'Pastel Acrylic Character Standee'
+      'Pastel Acrylic Character Standee',
+      'Quilted Lavender Vanity & Bag Pouch',
+      'Mulberry Silk Scrunchie Duo',
+      'Layered Heart Gold Necklace',
+      'Woven Lavender Crochet Tote Bag'
     );
   `);
 
