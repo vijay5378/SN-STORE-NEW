@@ -149,12 +149,6 @@ export interface HomepageCategoryTile {
 
 export const HOMEPAGE_CATEGORY_TILES: HomepageCategoryTile[] = [
   {
-    label: 'NEWLY LAUNCHED',
-    href: '/shop?newArrival=1',
-    image: '/images/hero-multi-category.jpg',
-    alt: 'Newly launched curated pieces at SN STORE',
-  },
-  {
     label: 'RINGS',
     href: '/shop?category=rings',
     image: '/images/sn-ring-01.jpg',

@@ -60,14 +60,6 @@ export function StoreFooter({ settings }: { settings: StoreSettings }) {
             </li>
             <li>
               <Link
-                href="/collections/newly-launched"
-                className="font-body text-body-sm text-warm-ivory hover:text-blush-pink"
-              >
-                Newly Launched
-              </Link>
-            </li>
-            <li>
-              <Link
                 href="/collections/rings"
                 className="font-body text-body-sm text-warm-ivory hover:text-blush-pink"
               >

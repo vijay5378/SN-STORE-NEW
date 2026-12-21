@@ -163,12 +163,6 @@ export function StoreHeader({
             >
               Build Gift Hamper
             </Link>
-            <Link
-              href="/collections/newly-launched"
-              className={navLinkClass(pathname === '/collections/newly-launched')}
-            >
-              Newly Launched
-            </Link>
           </nav>
 
           <div className="flex items-center gap-1 sm:gap-gutter-sm shrink-0">
@@ -272,16 +266,6 @@ export function StoreHeader({
                     Shop All
                   </Link>
                 </li>
-                <li>
-                  <Link
-                    href="/shop?newArrival=1"
-                    onClick={() => setMobileMenuOpen(false)}
-                    className="block py-1.5 font-body text-body-lg text-primary font-medium"
-                  >
-                    Newly Launched
-                  </Link>
-                </li>
-
                 {MAIN_CATEGORY_TREE.map((cat) => {
                   const hasSubs = cat.subcategories.length > 0;
                   const isOpen = expandedMobileCat === cat.slug;

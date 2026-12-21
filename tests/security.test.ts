@@ -32,14 +32,13 @@ describe('SN STORE Catalogue Hierarchy & Security Hardening', () => {
     fs.rmSync(tempDir, { recursive: true, force: true });
   });
 
-  it('defines exact 9 main categories, subcategories, and 16 homepage tiles starting with NEWLY LAUNCHED', () => {
+  it('defines exact 9 main categories, subcategories, and 16 homepage tiles', () => {
     assert.equal(MAIN_CATEGORY_TREE.length, 9);
     assert.deepEqual(
       MAIN_CATEGORY_TREE.map((c) => c.name),
       ['Jewellery', 'Anime Figures', 'Bottles', 'Lamps', 'Crochet', 'Handmade Bags', 'Toys', 'Stationery', 'Keychains']
     );
-    assert.equal(HOMEPAGE_CATEGORY_TILES.length, 17);
-    assert.equal(HOMEPAGE_CATEGORY_TILES[0]?.label, 'NEWLY LAUNCHED');
+    assert.equal(HOMEPAGE_CATEGORY_TILES.length, 16);
     assert.deepEqual(expandCategorySlugs(['jewellery']), [
       'jewellery',
       'rings',

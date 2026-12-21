@@ -7,7 +7,6 @@ import { formatINR, getCardThumbnailSrc, getProductImageAlt } from '@/lib/format
 import type { Product } from '@/lib/types';
 
 const QUICK_CATEGORIES = [
-  { label: 'Newly Launched', href: '/shop?newArrival=1' },
   { label: 'Rings', href: '/shop?category=rings' },
   { label: 'Necklaces', href: '/shop?category=necklaces' },
   { label: 'Anime Statues', href: '/shop?category=anime-statues' },
