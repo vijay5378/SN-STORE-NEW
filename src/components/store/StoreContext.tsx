@@ -5,12 +5,64 @@ import type { CartItem, Product } from '@/lib/types';
 
 const CART_STORAGE_KEY = 'sn_store_cart_v1';
 const WISHLIST_STORAGE_KEY = 'sn_store_wishlist_v1';
-const DEMO_CLEANUP_KEY = 'sn_store_demo_cleanup_v1';
+const DEMO_CLEANUP_KEY = 'sn_store_demo_cleanup_v2';
 const PRESERVED_PRODUCT_KEYS = new Set([
   CART_STORAGE_KEY,
   WISHLIST_STORAGE_KEY,
   'sn_store_recently_viewed_v1',
 ]);
+const REMOVED_DEMO_MARKERS = new Set([
+  'minimal-gold-pendant-necklace',
+  'layered-heart-gold-necklace',
+  'quilted-lavender-vanity-pouch',
+  'mulberry-silk-scrunchie-duo',
+  'pearl-accent-blush-claw-clip',
+  'moonlit-shrine-collector-anime-statue',
+  'moonlit-shrine-collector-figurine',
+  'sakura-spirit-chibi-anime-statue',
+  'sakura-spirit-chibi-figure',
+  'crescent-moon-ambient-desk-lamp',
+  'warm-tulip-night-table-lamp',
+  'soft-lavender-aesthetic-sipper',
+  'pastel-blush-insulated-bottle',
+  'celestial-katana-enamel-keychain',
+  'kawaii-chibi-acrylic-anime-keychain',
+  'single-stem-crochet-rose-keepsake',
+  'everlasting-pastel-crochet-tulip-bouquet',
+  'mini-crochet-cloud-tulip-charm',
+  'handmade-crochet-strawberry-bunny-keychain',
+  'little-joys-undated-aesthetic-planner',
+  'linen-hardcover-gratitude-memory-journal',
+  'cozy-cream-bear-desk-plushie',
+  'velvet-blush-plush-bunny-companion',
+  'pearl-handle-mini-crochet-sling-bag',
+  'woven-lavender-crochet-tote-bag',
+  'ruffled-lavender-crochet-scrunchie',
+  'daisy-crochet-hair-clips-pair',
+  'anime-aesthetic-curation-hamper',
+  'engraved-keepsake-locket',
+  'golden-hoop-earrings',
+  'pearl-stud-earrings',
+  'korean-flower-earrings',
+  'rose-gold-bracelet',
+  'charm-bracelet',
+  'pearl-beaded-bracelet',
+  'pearl-drop-necklace',
+  'heart-layered-necklace',
+  'sakura-enamel-pin-charm-set',
+  'mini-desk-buddy-figurine',
+  'pastel-acrylic-character-standee',
+  'embroidered-character-mini-pouch',
+]);
+
+function isRemovedDemoProductItem(item: unknown): boolean {
+  if (!item || typeof item !== 'object') return false;
+  const obj = item as Record<string, unknown>;
+  const slug = typeof obj.slug === 'string' ? obj.slug.trim().toLowerCase() : '';
+  const nestedProd = obj.product && typeof obj.product === 'object' ? (obj.product as Record<string, unknown>) : null;
+  const nestedSlug = nestedProd && typeof nestedProd.slug === 'string' ? nestedProd.slug.trim().toLowerCase() : '';
+  return (slug !== '' && REMOVED_DEMO_MARKERS.has(slug)) || (nestedSlug !== '' && REMOVED_DEMO_MARKERS.has(nestedSlug));
+}
 
 function isDemoOrderOrCustomerValue(raw: string): boolean {
   return (
@@ -24,6 +76,22 @@ export function runOneTimeDemoStorageCleanup(): void {
   if (typeof window === 'undefined') return;
   try {
     if (window.localStorage.getItem(DEMO_CLEANUP_KEY) === '1') return;
+
+    // Scrub removed demo products from cart, wishlist, and recently viewed without affecting genuine items
+    for (const key of [CART_STORAGE_KEY, WISHLIST_STORAGE_KEY, 'sn_store_recently_viewed_v1', 'sn_recently_viewed']) {
+      const raw = window.localStorage.getItem(key);
+      if (!raw) continue;
+      try {
+        const parsed = JSON.parse(raw) as unknown;
+        if (Array.isArray(parsed)) {
+          const filtered = parsed.filter((item) => !isRemovedDemoProductItem(item));
+          if (filtered.length === 0) window.localStorage.removeItem(key);
+          else if (filtered.length !== parsed.length) window.localStorage.setItem(key, JSON.stringify(filtered));
+        }
+      } catch {
+        // ignore invalid JSON
+      }
+    }
 
     const keys: string[] = [];
     for (let i = 0; i < window.localStorage.length; i++) {

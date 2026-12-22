@@ -99,9 +99,47 @@ describe('SN STORE Catalogue Hierarchy & Security Hardening', () => {
       }
     }
 
-    // Minimal Gold Pendant Necklace exists in necklaces
-    const minimal = listProducts({ search: 'Minimal Gold Pendant Necklace' });
-    assert.ok(minimal.some((p) => p.slug === 'minimal-gold-pendant-necklace' && p.category_slug === 'necklaces'));
+    // Removed demo products must NEVER be re-seeded
+    const allSeeded = listProducts({ includeInactive: true });
+    const bannedDemoSlugs = [
+      'minimal-gold-pendant-necklace',
+      'layered-heart-gold-necklace',
+      'quilted-lavender-vanity-pouch',
+      'mulberry-silk-scrunchie-duo',
+      'moonlit-shrine-collector-anime-statue',
+      'sakura-spirit-chibi-anime-statue',
+      'crescent-moon-ambient-desk-lamp',
+      'warm-tulip-night-table-lamp',
+      'soft-lavender-aesthetic-sipper',
+      'pastel-blush-insulated-bottle',
+      'celestial-katana-enamel-keychain',
+      'kawaii-chibi-acrylic-anime-keychain',
+      'single-stem-crochet-rose-keepsake',
+      'everlasting-pastel-crochet-tulip-bouquet',
+      'mini-crochet-cloud-tulip-charm',
+      'handmade-crochet-strawberry-bunny-keychain',
+      'little-joys-undated-aesthetic-planner',
+      'linen-hardcover-gratitude-memory-journal',
+      'cozy-cream-bear-desk-plushie',
+      'velvet-blush-plush-bunny-companion',
+      'pearl-handle-mini-crochet-sling-bag',
+      'woven-lavender-crochet-tote-bag',
+      'ruffled-lavender-crochet-scrunchie',
+      'daisy-crochet-hair-clips-pair',
+    ];
+    for (const banned of bannedDemoSlugs) {
+      assert.equal(
+        allSeeded.some((p) => p.slug === banned),
+        false,
+        `Demo product ${banned} should not be seeded`
+      );
+    }
+
+    // Real products exist properly
+    assert.ok(allSeeded.some((p) => p.slug === 'twin-bead-open-ring-set' && p.category_slug === 'rings'));
+    assert.ok(allSeeded.some((p) => p.slug === 'brushed-black-engraved-dog-tag-necklace' && p.category_slug === 'necklaces'));
+    assert.ok(allSeeded.some((p) => p.slug === 'super-saiyan-blue-goku-mini-statue' && p.category_slug === 'anime-statues'));
+    assert.ok(allSeeded.some((p) => p.slug === 'peach-sleepy-shinchan-spiral-notebook' && p.category_slug === 'stationery'));
 
     // IDOR check: trackOrder without contact or with wrong contact MUST return null
     getDb()
