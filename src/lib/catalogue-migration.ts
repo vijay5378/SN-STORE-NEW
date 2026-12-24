@@ -2116,6 +2116,27 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isPersonalisable: 0,
     salesCount: 0,
   },
+  {
+    name: 'Kat Kat Chocolate Novelty Eraser (Single Pack)',
+    slug: 'kat-kat-chocolate-novelty-eraser-single-pack',
+    sku: 'SN-STN-106',
+    categorySlug: 'erasers',
+    price: 20,
+    compareAtPrice: null,
+    stock: 25,
+    shortDescription: 'Fun chocolate-bar-styled novelty eraser in a metallic red foil wrapper.',
+    description: "Satisfy your stationery cravings with this fun chocolate-bar-styled novelty eraser packed in a metallic red foil wrapper. Designed for clean, residue-free erasing, it's great for school pouches, cute desk setups, party favors, and gifting.",
+    materials: 'Soft non-toxic rubber eraser in metallic foil wrapper',
+    dimensions: 'Single pack novelty eraser',
+    careInstructions: 'Keep in wrapper or dry pouch.',
+    variants: [{ name: 'Single Pack', colorHex: '#B91C1C', skuSuffix: 'SGL' }],
+    images: ['/images/stationery-katkat-eraser.jpg'],
+    badge: 'New Arrival',
+    isBestseller: 0,
+    isNewArrival: 1,
+    isPersonalisable: 0,
+    salesCount: 0,
+  },
 ];
 
 export function ensureCatalogueHierarchyAndSampleProducts(db: DatabaseSync): void {

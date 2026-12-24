@@ -129,7 +129,14 @@ export const MAIN_CATEGORY_TREE: CategoryTreeNode[] = [
     slug: 'stationery',
     description: 'Cute notebooks, pastel planners, aesthetic pens, and sticker sets.',
     image: '/images/cat-books.jpg',
-    subcategories: [],
+    subcategories: [
+      {
+        name: 'Erasers',
+        slug: 'erasers',
+        description: 'Cute novelty erasers and fun collectible desk erasers.',
+        image: '/images/stationery-katkat-eraser.jpg',
+      },
+    ],
   },
   {
     name: 'Keychains',
