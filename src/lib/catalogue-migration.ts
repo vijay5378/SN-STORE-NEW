@@ -2158,6 +2158,27 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isPersonalisable: 0,
     salesCount: 0,
   },
+  {
+    name: 'Chocolate Bar Novelty Eraser Pack',
+    slug: 'chocolate-bar-novelty-eraser-pack',
+    sku: 'SN-STN-108',
+    categorySlug: 'erasers',
+    price: 25,
+    compareAtPrice: null,
+    stock: 25,
+    shortDescription: 'Chocolate-bar-styled novelty eraser in a glossy dark brown wrapper with bold "ERASER" lettering.',
+    description: 'Add a fun snack-inspired touch to your pencil pouch with this chocolate-bar-styled novelty eraser in a glossy dark brown wrapper with bold "ERASER" lettering and a cute cartoon mascot. Designed for everyday school and desk use, it also makes a playful collectible, party favor, or small gift.',
+    materials: 'Soft non-toxic rubber eraser in glossy brown foil wrapper',
+    dimensions: 'Single pack novelty eraser',
+    careInstructions: 'Keep in wrapper or dry pencil pouch.',
+    variants: [{ name: 'Dark Brown Pack', colorHex: '#4E2A1E', skuSuffix: 'BRN' }],
+    images: ['/images/stationery-chocolate-bar-eraser.jpg'],
+    badge: 'New Arrival',
+    isBestseller: 0,
+    isNewArrival: 1,
+    isPersonalisable: 0,
+    salesCount: 0,
+  },
 ];
 
 export function ensureCatalogueHierarchyAndSampleProducts(db: DatabaseSync): void {
