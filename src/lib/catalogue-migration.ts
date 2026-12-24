@@ -2094,6 +2094,28 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isPersonalisable: 0,
     salesCount: 0,
   },
+  // Novelty Stationery (Pizza Slice Eraser Box Set @ ₹100)
+  {
+    name: 'Pizza Slice Novelty Eraser Box Set (6-Piece)',
+    slug: 'pizza-slice-novelty-eraser-box-set-6-piece',
+    sku: 'SN-STN-105',
+    categorySlug: 'stationery',
+    price: 100,
+    compareAtPrice: null,
+    stock: 25,
+    shortDescription: 'Mini pizza box with 6 removable pizza-slice erasers featuring crust edges and colorful toppings.',
+    description: 'Fun and collectible novelty stationery—this mini pizza box holds 6 removable pizza-slice erasers crafted with crust edges, cheese-toned bases, and red, green, and tan topping details. Great for school pouches, desk displays, party favors, and cute gifts.',
+    materials: 'Soft non-toxic rubber erasers in mini cardboard gift box',
+    dimensions: '6-piece pizza box set',
+    careInstructions: 'Keep in the box when not in use.',
+    variants: [{ name: '6-Piece Box Set', colorHex: '#DC2626', skuSuffix: 'SET' }],
+    images: ['/images/stationery-pizza-eraser-set.jpg'],
+    badge: 'New Arrival',
+    isBestseller: 0,
+    isNewArrival: 1,
+    isPersonalisable: 0,
+    salesCount: 0,
+  },
 ];
 
 export function ensureCatalogueHierarchyAndSampleProducts(db: DatabaseSync): void {
