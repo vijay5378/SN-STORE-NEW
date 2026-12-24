@@ -120,8 +120,8 @@ export const MAIN_CATEGORY_TREE: CategoryTreeNode[] = [
   {
     name: 'Toys',
     slug: 'toys',
-    description: 'Soft plush desk companions, cuddly bunnies, and whimsical gift toys.',
-    image: '/images/cat-toys.jpg',
+    description: 'Cute collectible dragon figures, desk companions, and fun gift toys.',
+    image: '/images/toy-black-night-fury-dragon.jpg',
     subcategories: [],
   },
   {
@@ -236,8 +236,8 @@ export const HOMEPAGE_CATEGORY_TILES: HomepageCategoryTile[] = [
   {
     label: 'TOYS',
     href: '/shop?category=toys',
-    image: '/images/cat-toys.jpg',
-    alt: 'Soft plush gift toys',
+    image: '/images/toy-black-night-fury-dragon.jpg',
+    alt: 'Black Night Fury Chibi Dragon Toy Figure',
   },
   {
     label: 'STATIONERY',
