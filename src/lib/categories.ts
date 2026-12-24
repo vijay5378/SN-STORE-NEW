@@ -80,8 +80,8 @@ export const MAIN_CATEGORY_TREE: CategoryTreeNode[] = [
   {
     name: 'Lamps',
     slug: 'lamps',
-    description: 'Warm-glowing tulip, moon, and pastel bedside desk lamps.',
-    image: '/images/cat-lamps.jpg',
+    description: 'Cute character night lamps with a soft, cozy warm LED glow.',
+    image: '/images/lamp-kawaii-unicorn.jpg',
     subcategories: [],
   },
   {
@@ -199,8 +199,8 @@ export const HOMEPAGE_CATEGORY_TILES: HomepageCategoryTile[] = [
   {
     label: 'LAMPS',
     href: '/shop?category=lamps',
-    image: '/images/cat-lamps.jpg',
-    alt: 'Warm aesthetic desk and bedside lamps',
+    image: '/images/lamp-kawaii-unicorn.jpg',
+    alt: 'Kawaii Pastel Pink Unicorn Night Lamp',
   },
   {
     label: 'CROCHET KEYCHAINS',
