@@ -2137,6 +2137,27 @@ const NEW_CATEGORY_SAMPLE_PRODUCTS: SampleProductDef[] = [
     isPersonalisable: 0,
     salesCount: 0,
   },
+  {
+    name: "Crisp's Potato Chip Novelty Eraser Pack",
+    slug: 'crisps-potato-chip-novelty-eraser-pack',
+    sku: 'SN-STN-107',
+    categorySlug: 'erasers',
+    price: 50,
+    compareAtPrice: null,
+    stock: 25,
+    shortDescription: 'Playful potato-chip-styled novelty eraser packed in a bright green foil pouch.',
+    description: 'Bring a playful snack-time twist to your desk with this potato-chip-styled novelty eraser packed in a bright green foil pouch. Fun to collect, easy to spot in a pencil case, and great for school pouches, study setups, party favors, and gifting.',
+    materials: 'Soft non-toxic rubber eraser in green foil pouch',
+    dimensions: 'Single pack novelty eraser pouch',
+    careInstructions: 'Keep in pouch or dry pencil case.',
+    variants: [{ name: 'Green Pack', colorHex: '#22C55E', skuSuffix: 'GRN' }],
+    images: ['/images/stationery-crisps-eraser.jpg'],
+    badge: 'New Arrival',
+    isBestseller: 0,
+    isNewArrival: 1,
+    isPersonalisable: 0,
+    salesCount: 0,
+  },
 ];
 
 export function ensureCatalogueHierarchyAndSampleProducts(db: DatabaseSync): void {
